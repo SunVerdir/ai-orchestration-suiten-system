@@ -1,0 +1,33 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private source documents and local working files
+private/
+raw/
+working/
+*.pptx
+*.docx
+*.xlsx
+
+# Unreviewed capture and generated media
+recordings/
+media/raw/
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,21 @@
+name: Teaching code and local links
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Unit tests (not field-effect evaluation)
+        run: python -m unittest discover -s tests -v
+      - name: Relative links and public files
+        run: python tools/check_repository.py
+      - name: JSON smoke test
+        run: python examples/suiten_flow_tutorial.py --json | python -m json.tool > /dev/null

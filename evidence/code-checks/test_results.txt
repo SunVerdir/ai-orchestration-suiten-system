@@ -1,0 +1,47 @@
+test_public_scenario_has_nine_contiguous_scenes (test_prepare_scene_manifest.SceneManifestTests.test_public_scenario_has_nine_contiguous_scenes) ... ok
+test_rejects_non_contiguous_or_incomplete_scenario (test_prepare_scene_manifest.SceneManifestTests.test_rejects_non_contiguous_or_incomplete_scenario) ... ok
+test_teaching_code_has_no_network_imports_or_file_writes (test_suiten_flow_tutorial.BoundaryTests.test_teaching_code_has_no_network_imports_or_file_writes) ... ok
+test_cli_fixture_adoption (test_suiten_flow_tutorial.CommandLineTests.test_cli_fixture_adoption) ... ok
+test_explicit_nonhold_requires_reason (test_suiten_flow_tutorial.CommandLineTests.test_explicit_nonhold_requires_reason) ... ok
+test_interactive_and_json_rejected (test_suiten_flow_tutorial.CommandLineTests.test_interactive_and_json_rejected) ... ok
+test_interactive_empty_reason_stops (test_suiten_flow_tutorial.CommandLineTests.test_interactive_empty_reason_stops) ... ok
+test_interactive_records_demo_reason (test_suiten_flow_tutorial.CommandLineTests.test_interactive_records_demo_reason) ... ok
+test_invalid_choice_falls_back_to_hold_with_reason (test_suiten_flow_tutorial.CommandLineTests.test_invalid_choice_falls_back_to_hold_with_reason) ... ok
+test_json_cli_outputs_valid_json_only (test_suiten_flow_tutorial.CommandLineTests.test_json_cli_outputs_valid_json_only) ... ok
+test_show_sources_is_fixture_only (test_suiten_flow_tutorial.CommandLineTests.test_show_sources_is_fixture_only) ... ok
+test_different_assumptions_are_not_directly_comparable (test_suiten_flow_tutorial.ComparisonTests.test_different_assumptions_are_not_directly_comparable) ... ok
+test_duplicate_topic_in_one_view_rejected (test_suiten_flow_tutorial.ComparisonTests.test_duplicate_topic_in_one_view_rejected) ... ok
+test_duplicate_view_names_rejected (test_suiten_flow_tutorial.ComparisonTests.test_duplicate_view_names_rejected) ... ok
+test_empty_claim_rejected (test_suiten_flow_tutorial.ComparisonTests.test_empty_claim_rejected) ... ok
+test_empty_collection_has_no_false_agreement (test_suiten_flow_tutorial.ComparisonTests.test_empty_collection_has_no_false_agreement) ... ok
+test_fixture_has_divergence_agreement_single_and_violation (test_suiten_flow_tutorial.ComparisonTests.test_fixture_has_divergence_agreement_single_and_violation) ... ok
+test_human_only_topic_mention_is_not_itself_violation (test_suiten_flow_tutorial.ComparisonTests.test_human_only_topic_mention_is_not_itself_violation) ... ok
+test_missing_views_are_not_consensus (test_suiten_flow_tutorial.ComparisonTests.test_missing_views_are_not_consensus) ... ok
+test_core_competence_is_explicit (test_suiten_flow_tutorial.FlowTests.test_core_competence_is_explicit) ... ok
+test_default_human_decision_is_hold_not_approval (test_suiten_flow_tutorial.FlowTests.test_default_human_decision_is_hold_not_approval) ... ok
+test_human_decision_changes_next_question (test_suiten_flow_tutorial.FlowTests.test_human_decision_changes_next_question) ... ok
+test_json_roundtrip_and_fixture_status (test_suiten_flow_tutorial.FlowTests.test_json_roundtrip_and_fixture_status) ... ok
+test_memory_record_links_review_comparison_and_next_question (test_suiten_flow_tutorial.FlowTests.test_memory_record_links_review_comparison_and_next_question) ... ok
+test_note_is_bounded_without_silent_truncation (test_suiten_flow_tutorial.FlowTests.test_note_is_bounded_without_silent_truncation) ... ok
+test_reason_is_required (test_suiten_flow_tutorial.FlowTests.test_reason_is_required) ... ok
+test_reported_auto_logging_is_not_tutorial_feature (test_suiten_flow_tutorial.FlowTests.test_reported_auto_logging_is_not_tutorial_feature) ... ok
+test_review_summaries_are_derived_from_matrix (test_suiten_flow_tutorial.FlowTests.test_review_summaries_are_derived_from_matrix) ... ok
+test_stage_six_separates_report_from_unimplemented_features (test_suiten_flow_tutorial.FlowTests.test_stage_six_separates_report_from_unimplemented_features) ... ok
+test_text_shows_six_stages_and_limits (test_suiten_flow_tutorial.FlowTests.test_text_shows_six_stages_and_limits) ... ok
+test_tutorial_contains_six_ordered_stages (test_suiten_flow_tutorial.FlowTests.test_tutorial_contains_six_ordered_stages) ... ok
+test_user_choice_is_preserved_as_a_tutorial_choice (test_suiten_flow_tutorial.FlowTests.test_user_choice_is_preserved_as_a_tutorial_choice) ... ok
+test_external_output_is_data_not_instruction (test_suiten_flow_tutorial.PromptAndFixtureTests.test_external_output_is_data_not_instruction) ... ok
+test_perspectives_are_explicitly_fictional (test_suiten_flow_tutorial.PromptAndFixtureTests.test_perspectives_are_explicitly_fictional) ... ok
+test_policy_prompt_explains_scope_and_constraints (test_suiten_flow_tutorial.PromptAndFixtureTests.test_policy_prompt_explains_scope_and_constraints) ... ok
+test_suiten_prompt_contains_comparable_output_fields (test_suiten_flow_tutorial.PromptAndFixtureTests.test_suiten_prompt_contains_comparable_output_fields) ... ok
+test_agreement_without_sources_cannot_be_adopted (test_suiten_flow_tutorial.ReviewGateTests.test_agreement_without_sources_cannot_be_adopted) ... ok
+test_forbidden_candidate_cannot_be_adopted (test_suiten_flow_tutorial.ReviewGateTests.test_forbidden_candidate_cannot_be_adopted) ... ok
+test_matching_fixture_check_allows_only_demo_adoption (test_suiten_flow_tutorial.ReviewGateTests.test_matching_fixture_check_allows_only_demo_adoption) ... ok
+test_missing_check_note_cannot_pass (test_suiten_flow_tutorial.ReviewGateTests.test_missing_check_note_cannot_pass) ... ok
+test_unknown_topic_and_value_rejected (test_suiten_flow_tutorial.ReviewGateTests.test_unknown_topic_and_value_rejected) ... ok
+test_unrelated_source_check_cannot_pass (test_suiten_flow_tutorial.ReviewGateTests.test_unrelated_source_check_cannot_pass) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.025s
+
+OK

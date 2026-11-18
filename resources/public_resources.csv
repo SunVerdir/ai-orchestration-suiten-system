@@ -1,0 +1,10 @@
+resource_id,title,url,description,category,rights_note
+R01,Humanity-GenAI-World,https://www.youtube.com/watch?v=uRlKqX8vtk4,公開プロトタイプを説明する活動資料,video,リンク参照と映像転載許諾は別
+R02,三方よしガーディアンPJ,https://www.youtube.com/watch?v=UsXuCaalj-8,政策試作・人の判断を説明する活動資料,video,リンク参照と映像転載許諾は別
+R03,人間中心のSociety 5.0,https://www.youtube.com/watch?v=ytwcI6eXzXA,人間中心の社会構想を補う活動資料,video,リンク参照と映像転載許諾は別
+R04,政策形成ページ,https://www.sunverdir.com/Policy-Formation,政策案・発信の参照先,web,リンク掲載は画面転載許諾を意味しない
+R05,大人食堂・全8巻,https://note.com/society/m/mcd036ce330be,政策モジュール・将来構想の参照先,publication,記事・画像の転載条件は別途確認
+R06,SunVerdir GitHub,https://github.com/SunVerdir,公開コード・文書への入口,code,各リポジトリ・成果物のライセンスを個別確認
+R07,ORCID,https://orcid.org/0009-0003-1371-5267,研究記録の入口,profile,プロフィールは査読や効果の認証ではない
+R08,AIオーケストレーション記事,https://note.com/society/n/n70a554d95cfc,AI協働について本人が説明する資料,publication,記事・画面の転載条件は別途確認
+R09,ProtoPedia,https://protopedia.net/prototyper/atsunari_sugano,試作紹介の入口,profile,画面転載条件は別途確認

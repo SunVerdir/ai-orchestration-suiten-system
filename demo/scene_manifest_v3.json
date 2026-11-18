@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "scenario_version": "v3.0-public",
+  "artifact_kind": "editorial_manifest_not_vendor_api_payload",
+  "source_file": "scenario_v3.md",
+  "source_sha256": "1b06e582795bb40091220fd473a439ad209b3ec30dd52a58868914a3831eae78",
+  "target_duration_seconds": 170,
+  "maximum_duration_seconds": 180,
+  "audio_generated": false,
+  "video_generated": false,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start": "0:00",
+      "end": "0:15",
+      "start_seconds": 0,
+      "end_seconds": 15,
+      "duration_seconds": 15,
+      "title": "飛散するアイデアを、見える形へ",
+      "narration": "資本が乏しくても、知の可能性は乏しくない。散らばる政策アイデアを、確かめられる試作品へ。AIオーケストレーション萃点システムの実践をご紹介します。",
+      "claim_ids": [
+        "C06"
+      ],
+      "purpose": "project introduction",
+      "production_status": "storyboard_only_media_not_created"
+    },
+    {
+      "scene_id": "S02",
+      "start": "0:15",
+      "end": "0:35",
+      "start_seconds": 15,
+      "end_seconds": 35,
+      "duration_seconds": 20,
+      "title": "誰の、どの仕事を変えるか",
+      "narration": "対象は、研究NPO自身が担う政策形成と試作です。子ども食堂DAOの政策案やブリーフ、試作仕様を少人数で整える。その仕事の重複を減らし、地域食支援を支える仕組みづくりへつなげます。",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ],
+      "purpose": "user and task",
+      "production_status": "storyboard_only_media_not_created"
+    },
+    {
+      "scene_id": "S03",
+      "start": "0:35",
+      "end": "0:50",
+      "start_seconds": 35,
+      "end_seconds": 50,
+      "duration_seconds": 15,
+      "title": "公開資料は、活動の参照先",
+      "narration": "公開動画、コード、記事など、九件の公開資料。応募者が萃点システムの活用事例として示す活動の参照先です。試行十一件とは区別します。",
+      "claim_ids": [
+        "C07"
+      ],
+      "purpose": "public references",
+      "production_status": "storyboard_only_media_not_created"
+    },
+    {
+      "scene_id": "S04",
+      "start": "0:50",
+      "end": "1:05",
+      "start_seconds": 50,
+      "end_seconds": 65,
+      "duration_seconds": 15,
+      "title": "判断の準備を変える",
+      "narration": "人が個別に整理・執筆する手順から、AIの候補を比較し、人が根拠を確かめる手順へ。変えるのは判断の準備。最終承認は、人が担い続けます。",
+      "claim_ids": [
+        "C06"
+      ],
+      "purpose": "human-led workflow",
+      "production_status": "storyboard_only_media_not_created"
+    },
+    {
+      "scene_id": "S05",
+      "start": "1:05",
+      "end": "1:50",
+      "start_seconds": 65,
+      "end_seconds": 110,
+      "duration_seconds": 45,
+      "title": "中核実演：構造化から、問い直しと試作へ",
+      "narration": "まず、政策メモと一次資料、完成基準をそろえます。AIがアイデアを構造化し、改善候補を出す。候補の相違や根拠不足を、新たな問いへ変えます。AIの一致を、正しさとはみなしません。人が原典を開き、事実と仮説、未確認を分け、採用・修正・保留を決める。その理由を残し、承認した案をブリーフや試作仕様へつなげます。",
+      "claim_ids": [
+        "C06"
+      ],
+      "purpose": "core process",
+      "production_status": "storyboard_only_media_not_created"
+    },
+    {
+      "scene_id": "S06",
+      "start": "1:50",
+      "end": "2:00",
+      "start_seconds": 110,
+      "end_seconds": 120,
+      "duration_seconds": 10,
+      "title": "動画制作にも、同じ考え方を適用する",
+      "narration": "今回のシナリオ改訂も、AIの改善候補と人の指示を反映した制作過程です。確認・承認の記録は、完成まで残します。",
+      "claim_ids": [
+        "C06"
+      ],
+      "purpose": "documented revision",
+      "production_status": "storyboard_only_media_not_created"
+    },
+    {
+      "scene_id": "S07",
+      "start": "2:00",
+      "end": "2:15",
+      "start_seconds": 120,
+      "end_seconds": 135,
+      "duration_seconds": 15,
+      "title": "国産モデルの使用と、追加検証を分ける",
+      "narration": "GIPU提供モデルは使用済みと、応募者が報告しています。CPUでの追加評価と、通信断で業務全体を続けられるかの試験は、分けて行う計画です。",
+      "claim_ids": [
+        "C04"
+      ],
+      "purpose": "domestic model and planned tests",
+      "production_status": "storyboard_only_media_not_created"
+    },
+    {
+      "scene_id": "S08",
+      "start": "2:15",
+      "end": "2:32",
+      "start_seconds": 135,
+      "end_seconds": 152,
+      "duration_seconds": 17,
+      "title": "本人の試行報告から、同条件評価へ",
+      "narration": "十一件は、応募者本人が報告する比較・試行です。効果の一般化はせず、最善の手作業と現在のAI運用を、同じ課題・完成基準で比較。人の時間、修正量、品質を分けて測ります。",
+      "claim_ids": [
+        "C05"
+      ],
+      "purpose": "reported trials and evaluation plan",
+      "production_status": "storyboard_only_media_not_created"
+    },
+    {
+      "scene_id": "S09",
+      "start": "2:32",
+      "end": "2:50",
+      "start_seconds": 152,
+      "end_seconds": 170,
+      "duration_seconds": 18,
+      "title": "人の時間を、本質的な検討へ",
+      "narration": "人の時間を、本質的な検討へ。研究業務で得た知見を、合意と検証を重ねながら地域へつなぐ。小さく作り、問い直し、根拠を残す。岡山から、支える人が支え続けられる仕組みを目指します。",
+      "claim_ids": [
+        "C08"
+      ],
+      "purpose": "future regional validation",
+      "production_status": "storyboard_only_media_not_created"
+    }
+  ]
+}

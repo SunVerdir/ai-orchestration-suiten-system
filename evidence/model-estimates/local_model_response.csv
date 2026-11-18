@@ -1,0 +1,2 @@
+source,screen_title_model_reference,assistant_model_label,visible_raw_response,normalized_comparable_estimate,comparison_status,screenshot_filename,attribution_status,notes
+Applicant-shared LM Studio screenshot,"推論_Qwen3.5-4B-UD-japanese-imatrix GGUF (UD-Q4_K_XL)","google_gemma-3-4b-it","AIオーケストレーション：180 → 単純利用：50",,別尺度の探索的推定。海外6値の集計から除外,0_開発実証_国産基盤モデル_AIオーケストレーション萃点システム.png,"要確認","画面タイトルはQwen3.5-4B UD Japanese Imatrixを示す一方、応答直前のモデル表示はGoogle Gemma 3 4B IT。推定値はプロンプト指定の100基準にも従っておらず、モデル帰属と尺度が確定するまで国産モデルの性能結果として扱わない"

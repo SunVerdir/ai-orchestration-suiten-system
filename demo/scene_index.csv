@@ -1,0 +1,10 @@
+scene_id,start,end,duration_seconds,title,claim_ids,purpose,production_status
+S01,0:00,0:15,15,飛散するアイデアを、見える形へ,C06,project introduction,storyboard_only_media_not_created
+S02,0:15,0:35,20,誰の、どの仕事を変えるか,C01;C03,user and task,storyboard_only_media_not_created
+S03,0:35,0:50,15,公開資料は、活動の参照先,C07,public references,storyboard_only_media_not_created
+S04,0:50,1:05,15,判断の準備を変える,C06,human-led workflow,storyboard_only_media_not_created
+S05,1:05,1:50,45,中核実演：構造化から、問い直しと試作へ,C06,core process,storyboard_only_media_not_created
+S06,1:50,2:00,10,動画制作にも、同じ考え方を適用する,C06,documented revision,storyboard_only_media_not_created
+S07,2:00,2:15,15,国産モデルの使用と、追加検証を分ける,C04,domestic model and planned tests,storyboard_only_media_not_created
+S08,2:15,2:32,17,本人の試行報告から、同条件評価へ,C05,reported trials and evaluation plan,storyboard_only_media_not_created
+S09,2:32,2:50,18,人の時間を、本質的な検討へ,C08,future regional validation,storyboard_only_media_not_created

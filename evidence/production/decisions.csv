@@ -1,0 +1,1 @@
+decision_id,task_id,target_section,input_source,input_version,ai_service_or_model,ai_suggestion,applicant_instruction,decision,reason,revised_artifact,revised_version,primary_source_check_status,reviewer,reviewed_at,approval_status,approved_version,approved_by,approved_at,human_minutes,ai_wait_minutes,public_visibility,rights_status,note
