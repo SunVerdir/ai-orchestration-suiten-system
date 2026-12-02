@@ -1,3 +1,18 @@
+# 2026-12-02 最終検査時の実行結果
+
+test_adopt_cannot_use_a_registered_but_unlinked_source (test_policy_stub.HumanDecisionTests.test_adopt_cannot_use_a_registered_but_unlinked_source) ... ok
+test_adopt_requires_a_registered_source_and_candidate (test_policy_stub.HumanDecisionTests.test_adopt_requires_a_registered_source_and_candidate) ... ok
+test_ai_cannot_be_recorded_as_human_reviewer (test_policy_stub.HumanDecisionTests.test_ai_cannot_be_recorded_as_human_reviewer) ... ok
+test_hold_can_be_recorded_without_source_confirmation (test_policy_stub.HumanDecisionTests.test_hold_can_be_recorded_without_source_confirmation) ... ok
+test_resource_scenario_rejects_negative_quantity (test_policy_stub.ScenarioTests.test_resource_scenario_rejects_negative_quantity) ... ok
+test_resource_scenario_respects_need_capacity_and_conservation (test_policy_stub.ScenarioTests.test_resource_scenario_respects_need_capacity_and_conservation) ... ok
+test_support_record_store_rejects_duplicate_ids (test_policy_stub.ScenarioTests.test_support_record_store_rejects_duplicate_ids) ... ok
+test_task_allocator_returns_unapproved_plan_and_unassigned_items (test_policy_stub.ScenarioTests.test_task_allocator_returns_unapproved_plan_and_unassigned_items) ... ok
+test_duplicate_candidate_ids_are_rejected (test_policy_stub.SuitenReviewTests.test_duplicate_candidate_ids_are_rejected) ... ok
+test_missing_or_unknown_source_requires_review (test_policy_stub.SuitenReviewTests.test_missing_or_unknown_source_requires_review) ... ok
+test_partial_structured_values_are_not_called_aligned (test_policy_stub.SuitenReviewTests.test_partial_structured_values_are_not_called_aligned) ... ok
+test_structured_value_difference_is_flagged_not_resolved (test_policy_stub.SuitenReviewTests.test_structured_value_difference_is_flagged_not_resolved) ... ok
+test_text_is_not_semantically_compared (test_policy_stub.SuitenReviewTests.test_text_is_not_semantically_compared) ... ok
 test_public_scenario_has_nine_contiguous_scenes (test_prepare_scene_manifest.SceneManifestTests.test_public_scenario_has_nine_contiguous_scenes) ... ok
 test_rejects_non_contiguous_or_incomplete_scenario (test_prepare_scene_manifest.SceneManifestTests.test_rejects_non_contiguous_or_incomplete_scenario) ... ok
 test_teaching_code_has_no_network_imports_or_file_writes (test_suiten_flow_tutorial.BoundaryTests.test_teaching_code_has_no_network_imports_or_file_writes) ... ok
@@ -42,6 +57,6 @@ test_unknown_topic_and_value_rejected (test_suiten_flow_tutorial.ReviewGateTests
 test_unrelated_source_check_cannot_pass (test_suiten_flow_tutorial.ReviewGateTests.test_unrelated_source_check_cannot_pass) ... ok
 
 ----------------------------------------------------------------------
-Ran 42 tests in 0.025s
+Ran 55 tests in 0.024s
 
 OK
