@@ -1,75 +1,67 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+
 # 一括制作・GitHub公開の手順
 
-このフォルダは `SunVerdir/ai-orchestration-suiten-system` のリポジトリルート候補です。配布ZIPを展開すると正規名のフォルダが一つ現れます。本制作作業ではGitHubの新規作成・Push・設定変更を実施していません。
+このフォルダは既存の `SunVerdir/ai-orchestration-suiten-system` を更新するための配布用作業フォルダです。この制作作業ではGitHubへのログイン、コミット、Push、設定変更は行っていません。公開前に内容・権利・差分を利用者自身が確認してください。
 
-## 1. 展開し、入口を確かめる
+## 1. ZIPを展開しバックアップする
 
-Windowsの `dev/ai-orchestration-suiten-system` が空なら、ZIP内の同名フォルダの**中身**をそこへコピーしてください。同名フォルダを二重に入れず、直下にREADME・VISION・assetsがある状態にします。`.gitignore` と `.github` も含めます。
+配布ZIPを展開し、内部にある正規名の `ai-orchestration-suiten-system` フォルダを確認します。既存のローカルGit作業コピーがある場合は、まず別の場所にバックアップを作成し、未コミット変更を保全してください。Gitの `.git` フォルダは残し、配布版から上書きしないでください。
 
-既存ファイルがある場合は先に保全し、差分を確認してから置き換えます。既存の `.git`、未コミットの変更、手元で追加した原ログや秘密ファイルを混ぜないでください。
+## 2. 既存リポジトリのクローンを用意する
 
-## 2. ローカルで検査する
-
-Python 3.10以上。Windowsでは `python`、環境により `py -3`、Linux/macOSでは `python3` に読み替えられます。追加パッケージ不要です。
+正しいGitクローンがなければ別の場所に作成します。
 
 ```bash
-python examples/suiten_flow_tutorial.py
-python examples/suiten_flow_tutorial.py --json
+git clone https://github.com/SunVerdir/ai-orchestration-suiten-system.git
+cd ai-orchestration-suiten-system
+git status --short --branch
+```
+
+未コミット変更がある場合は、退避またはコミットしてから次へ進んでください。
+
+## 3. 配布版の中身を作業コピーへコピー
+
+展開したフォルダの**中身**をGitクローンのルートへコピーします。新しい二重フォルダを作らず、ルート直下に `README.md`、`VISION.md`、`assets/`、`examples/`、`docs/` 等がある状態にします。Windowsのエクスプローラーでコピーするか、macOS/Linux/Git Bashで例のように実行してください。`SOURCE` は展開場所に置き換えます。
+
+```bash
+# 既存Gitクローンのルートにいる状態で
+cp -a /path/to/ai-orchestration-suiten-system/. .
+```
+
+`.git` は配布版に含めません。コピー後、ローカルだけのファイルや変更が不用意に消えないよう `git status` と差分を確認してください。
+
+## 4. 公開前確認とローカルテスト
+
+Python 3.10以上とGitを用意します。追加パッケージは不要です。
+
+```bash
 python -m unittest discover -s tests -v
 python tools/check_repository.py
-```
-
-ローカル検査は相対リンク・CSV/JSON・素材の存在・コア宣言の一致などを確認します。外部URLの到達性、権利、事実性、業務効果を保証しません。GitHub Actionsは公開・Push後に同じテストとローカル検査を実行する設定を同梱しており、GitHub上で実行済みという意味ではありません。
-
-## 3. 公開前に内容を選ぶ
-
-| 確認対象 | 確認すること |
-|---|---|
-| README・VISION | 共通宣言、本人報告・未検証・構想の区別、意図した文言 |
-| 動画・画像 | 動画ID9FexVEs6zT0、画像1README・画像2VISION、PNG相対リンク、構想注記 |
-| 権利 | 図版の生成・編集履歴と公開・再配布条件。コードMIT・文書CC BYとは別区分 |
-| 索引 | 国産モデル使用・研究AEWの実証報告は保持。特定画面のモデル識別問題は個別に表示 |
-| 公開範囲 | 提案書原本・内部メモ・APIキー・個人情報・未公開ログが入っていないこと |
-| 教材 | 理由必須、架空資料照合申告、実務承認false、メモリ内記録であること |
-
-図版の権利条件を確認できない場合は公開を見合わせるか、図版と参照を外して検査し直してください。YouTube動画はクリック可能なサムネイルから案内します。GitHub README内の直接iframe再生や動画ファイル同梱ではありません。
-
-## 4. 新規Publicリポジトリを公開する場合
-
-GitとGitHub CLI `gh` のインストール・認証、Gitのuser.nameとuser.email設定が必要です。
-
-```powershell
-# Windows PowerShell
-.\scripts\publish_to_github.ps1
-```
-
-```bash
-# macOS / Linux / Git Bash
-bash scripts/publish_to_github.sh
-```
-
-公開先と内容を確認し、`PUBLIC SunVerdir/ai-orchestration-suiten-system` と入力した場合だけ初回コミット・新規Publicリポジトリ作成・Pushへ進みます。同名リポジトリや `.git` がある場合は停止し、上書きしません。公開は利用者が選択する別操作です。
-
-## 5. 同名リポジトリが既にある場合
-
-新規公開スクリプトは使いません。既存リポジトリをcloneした作業コピーで、ブランチを作り、公開候補ファイルをコピーし、テスト・差分・ステージした内容を確認してください。既存履歴を保持し、意図しないファイル削除やforce pushをしません。必要ならPull Requestで差分を確認してから反映します。
-
-```bash
-# 既存リポジトリの作業コピーで実行する例
-# 未コミット変更を保全してから進めてください。
-git status
-git switch -c improve-suiten-core
-# この制作版の公開ファイルをコピー後、上記のローカル検査を実行
+git status --short
 git diff --stat
 git diff
 ```
 
-この例はPushを実行しません。コミット・Push前に、ブランチ名・変更対象・公開先を確認してください。
+macOS/LinuxでPythonコマンドが `python3` の場合は読み替えてください。自動検査は相対リンク・CSV/JSON・素材の存在・コア宣言等を確認しますが、外部URLの到達性、権利、事実性、業務効果は保証しません。特に、図版・AIサービス画面の公開・改変・再配布条件を[第三者素材一覧](THIRD_PARTY_NOTICES.md)で確認してください。必要な権利が確認できない素材は公開前に削除し、参照箇所とZIPを更新してください。
 
-## About欄の候補（未設定）
+## 5. ブランチでPushしPull Requestを作る
 
-Description：`複数AIの違いを問いと人の判断へつなぐ、政策形成の方法論とローカル教材。`
+`main`に直接Pushする代わりに、レビュー用ブランチを作成する方法を推奨します。
 
-Topics：`ai-orchestration`、`human-in-the-loop`、`policy-formation`、`civic-tech`、`python`。
+```bash
+git switch -c docs/gradeup-20261202
+git add -A
+git diff --cached --stat
+git diff --cached
+git commit -m "Upgrade Sui-Ten repository materials"
+git push -u origin docs/gradeup-20261202
+```
 
-[全資料の入口](docs/index.md) · [安全と情報管理](SECURITY.md) · [ライセンス区分](LICENSING.md)
+ステージ後の差分に不要なファイル、秘密情報、権利未確認の素材が含まれていないことを確認します。Push後、GitHubでPull Requestを作成し、差分・画像表示・リンク・ライセンスを再確認してから既存の `main` へ反映してください。`git push --force` は使わないでください。
+
+## フォルダ全体を置き換える場合
+
+既存フォルダを削除してからコピーする場合は、必ずバックアップを取り、既存リポジトリの履歴を保持したGitクローンで行ってください。`.git` の削除、既存ファイルの一括削除、履歴の置き換えは行わず、`git status` と `git diff` で削除・上書き対象を一つずつ確認します。差分が不明な場合はPushせず、バックアップから復元してください。
+
+[ローカルPCの詳細手順](LOCAL-GITHUB-PUBLISH-JA.md) · [全資料の入口](docs/index.md) · [ライセンス区分](LICENSING.md)

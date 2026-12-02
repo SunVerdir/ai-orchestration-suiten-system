@@ -10,6 +10,7 @@
 | [コアコンピタンス](core-competence.md) | 五つの能力と人の理由ゲート |
 | [デモの歩き方](demo-walkthrough.md) | 架空教材の操作と出力の読み方 |
 | [STATUS](../STATUS.md)／[証拠索引](../evidence/README.md) | 本人報告・確認状態・実装と限界 |
+| [生産性シナリオ](../evidence/productivity-scenario.md) | 約9.9倍の本人概算・仮置き前提・計算と限界 |
 | [VISION](../VISION.md) | 本人提供の開発背景と地域への志 |
 | [用語集](glossary.md) | 政策FDE、AEW、HITL、SIなどの意味と境界 |
 | [PROJECT_FACTS](../PROJECT_FACTS.md) | 応募主体、体制、確定した前提 |
@@ -48,13 +49,14 @@ GENIAC-PRIZEテーマ1との関連は、[全体概要](overview.md)・[README](.
 | [サンプル出力](../examples/sample_output.txt) | 生成した架空出力。実在の業務記録ではない |
 | [JSON例](../examples/sample_result.json) | 実行して生成した非保存教材レコードの例 |
 | [教材テスト](../tests/) | 教材の指定ルールを点検するコード |
-| [実行済みテスト記録](../evidence/code-checks/test_results.txt) | 制作環境での42件通過。現場効果の証明ではない |
+| [実行済みテスト記録](../evidence/code-checks/test_results.txt) | 2026-12-02に制作環境で55件通過。現場効果の証明ではない |
 | [デモ制作案内](../demo/README.md) | 公開デモ用の制作素材と扱い方 |
 | [シナリオ](../demo/scenario_v3.md)／[ナレーション](../demo/narration_v3.txt) | デモの構成と台詞 |
 | [場面索引](../demo/scene_index.csv)／[場面マニフェスト](../demo/scene_manifest_v3.json) | 場面ごとの制作情報 |
 | [マニフェスト整備ツール](../tools/prepare_scene_manifest.py) | 場面情報を整える補助コード |
 | [マニフェストのテスト](../tests/test_prepare_scene_manifest.py) | 補助ツールの点検 |
-| [画像1](../assets/ai-orchestration-suiten-diagram-1.png)／[画像2](../assets/ai-orchestration-suiten-diagram-2.png) | 構想図。実在施設・稼働中の制度を示さない |
+| [README用編成・構成図](../assets/ai-orchestration-suiten-configuration-1.webp)／[VISION用萃点循環図](../assets/ai-orchestration-suiten-configuration-2.webp) | 人側の総監督、AI構成例、萃点と次の問いの概念図 |
+| [政策構想図1](../assets/ai-orchestration-suiten-diagram-1.png)／[政策構想図2](../assets/ai-orchestration-suiten-diagram-2.png) | 地域構想図。実在施設・稼働中の制度を示さない |
 | [YouTube動画](https://www.youtube.com/watch?v=9FexVEs6zT0) | 既存の実証コンセプト動画 |
 
 ## 証拠・参照・フィードバック
@@ -74,6 +76,7 @@ GENIAC-PRIZEテーマ1との関連は、[全体概要](overview.md)・[README](.
 |---|---|
 | [参加・提案方法](../CONTRIBUTING.md) | 変更・意見を寄せるときの案内 |
 | [公開手順](../PUBLISH.md) | GitHub公開前の確認と操作 |
+| [ローカルPCから既存リポジトリへ反映](../LOCAL-GITHUB-PUBLISH-JA.md) | バックアップ、上書き、テスト、差分確認、本人によるPush |
 | [公開補助スクリプト](../scripts/) | シェル・PowerShell向けの補助 |
 | [ローカル検査](../tools/check_repository.py)／[GitHub Actions設定](../.github/workflows/check.yml) | 相対リンク・CSV/JSON・教材の検査。GitHub上の実行は未実施 |
 | [安全と情報管理](../SECURITY.md) | 外部AI出力・判断・入力・公開の境界 |

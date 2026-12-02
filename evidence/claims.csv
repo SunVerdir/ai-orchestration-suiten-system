@@ -22,3 +22,4 @@ C20,異なる回答の相違・矛盾・外れ値を原典確認の問いへ結�
 C21,構造化架空主張のルール比較と理由・候補別照合申告ゲートを実装,限定的な教材実装確認,examples/suiten_core.pyとユニットテスト,明示した論点・前提・値・欠落の教材比較,../examples/suiten_core.py,意味分析・原典の真偽認証・実務承認ではない
 C22,比較・人の判断・次の問いを結ぶ非保存レコード1件を構成,限定的な教材実行確認,通常表示とJSON出力を実行,固定架空データと利用者入力のメモリ内例,../examples/sample_result.json,固定教材ID。外部工程の自動台帳・永続保存・モデル学習ではない
 C23,ローカル検査ツールとGitHub Actions設定を収録,設定ファイルの存在,tools/check_repository.pyと.github/workflows/check.yml,公開後に使えるコード・相対リンクの検査設定,../tools/check_repository.py; ../.github/workflows/check.yml,GitHub上のCI実行は未実施。外部URL・権利・事実性・業務効果を保証しない
+C24,約9.9倍は5種類の成果物の本人概算と従来工程の仮置きから算出した所要期間比シナリオ,公開ページの本人説明・算式の再計算,中点倍率12、15、約6.4、9、9の幾何平均,5成果物の日数ベースのシナリオ,productivity-scenario.md; https://www.sunverdir.com/ai-orchestration-suiten-system,同一条件の実測生産性、品質向上、労働時間削減、因果効果、第三者評価ではない。従来工程は仮置きであり統計的信頼区間ではない
