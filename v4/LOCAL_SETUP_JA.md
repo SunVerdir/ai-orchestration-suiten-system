@@ -314,6 +314,18 @@ https://github.com/SunVerdir/ai-orchestration-suiten-system/tree/main
 
 ---
 
+## 10.1 GitHub About（説明・Topics）の更新
+
+リポジトリのルートで、次のPowerShellスクリプトを実行する。説明文とHomepageを更新し、v4向けのTopicsを追加したうえで、更新後の値を表示する。
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\update-github-about.ps1
+```
+
+`gh`が未認証の場合は、先に`gh auth login`を実行する。Topicsが20個（GitHubの上限）に達している場合は、追加したいTopicを入れ替える。
+
+---
+
 ## 11. ロールバック
 
 push前に問題が見つかった場合、**ローカル変更を捨ててよいと確認できたときだけ**、次のいずれかを行う。
