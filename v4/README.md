@@ -24,6 +24,8 @@
 
 思想と長期ビジョンは[VISION](../VISION.md)、v3.0の詳細な知識ベースは[docs/index.md](../docs/index.md)を参照する。
 
+**キラーコンテンツ：** ルート[README](../README.md)の§4と[VISION](../VISION.md)の§3に、同じ4枚の構想図とYouTube 2本を配置している。図は実装・導入・効果の証拠ではなく、動画も独立評価ではない。
+
 ---
 
 ## 2. フォルダ構成
@@ -81,6 +83,7 @@ v4の文書変更は、次を満たしたときに受入とする。
 - [x] 既存の`docs/`、`examples/`、`tests/`、`evidence/`、`PREREGISTRATION.md`、`STATUS.md`、`PROJECT_FACTS.md`へのリンクが切れていない。
 - [x] AINP、4条件比較、H1〜H4、Level 1〜3、9.9倍の留保が、論文と整合する形で記載されている。
 - [x] 確定DOI、ORCID、Wikidata、SWHIDの意味が正確に区別されている。
+- [x] README §4とVISION §3に、4枚のキラー図とYouTube 2本が、構想・未検証の注記付きで配置されている。
 - [x] ローカルPCの新規フォルダ設置、`git status`／`git diff`、コミット、pushの手順がある。
 - [x] サンドボックスで全テスト（55件）とリンク検査が通過する。
 - [ ] `feat/v4-major-update`へコミット・pushされ、GitHub上で差分を確認できる。

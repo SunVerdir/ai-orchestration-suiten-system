@@ -6,7 +6,7 @@
 **新しい作業フォルダ：`C:\dev\ai-orchestration-suiten-system-v4`**  
 **ブランチ：`feat/v4-major-update`**
 
-この手順は、既存の`C:\dev\ai-orchestration-suiten-system-git`を直接上書きしない。新しいフォルダにcloneし、`git status`と`git diff`で差分を確認してからコミット・pushする。
+この手順は、既存の`C:\dev\ai-orchestration-suiten-system-git`を直接上書きしない。新しいフォルダにcloneするか、**完全版ZIPでフォルダごと一括差し替える**。どちらの場合も、旧フォルダのバックアップ、`git status`、テスト、リンク検査を経てからpushする。
 
 ---
 
@@ -93,6 +93,82 @@ Get-Content .\v4\README.md -TotalCount 20
 ```
 
 これで完了である。追加のコピーやコミットは不要。
+
+---
+
+## フォルダごと一括差し替える（完全版ZIP、推奨）
+
+部分的なコピーではなく、**リポジトリ全体を一つのフォルダとして置き換える**場合は、配布パッケージの`aios-v4-full-<commit>.zip`を使う。このZIPには、`.git`、`README.md`、`VISION.md`、`v4/`、`docs/`、`examples/`、`tests/`、`assets/`、`evidence/`等、リポジトリ全体が含まれる。
+
+> **注意：** 旧フォルダに未コミット変更がある場合は、必ず先にバックアップする。ZIPは旧フォルダを自動削除しない。展開先を確認してから置き換える。
+
+### 1. 旧フォルダをバックアップする
+
+```powershell
+$Old = "C:\dev\ai-orchestration-suiten-system-git"
+$Stamp = Get-Date -Format "yyyyMMdd-HHmmss"
+$Backup = "$Old.bak-$Stamp"
+
+if (Test-Path $Old) {
+    Rename-Item -Path $Old -NewName (Split-Path $Backup -Leaf)
+    Write-Host "旧フォルダを $Backup に退避しました。"
+}
+```
+
+### 2. 完全版ZIPを`C:\dev`へ展開する
+
+```powershell
+$Zip = "C:\dev\aios-v4-full-<commit>.zip"
+
+if (-not (Test-Path $Zip)) {
+    throw "完全版ZIPが見つかりません: $Zip"
+}
+
+Expand-Archive -Path $Zip -DestinationPath "C:\dev" -Force
+```
+
+ZIPのルートには、`ai-orchestration-suiten-system-git`フォルダが含まれる。展開後、次のフォルダができる。
+
+```text
+C:\dev\ai-orchestration-suiten-system-git\
+```
+
+### 3. コミットと作業ツリーを確認する
+
+```powershell
+Set-Location "C:\dev\ai-orchestration-suiten-system-git"
+
+git log -1 --format="%H%n%h %s"
+git status --short
+git branch --show-current
+```
+
+`feat/v4-major-update`ブランチで、作業ツリーがクリーンであることを確認する。
+
+### 4. テストとリンク検査を再実行する
+
+```powershell
+python -m unittest discover -s tests -v
+python tools/check_repository.py
+python examples/suiten_flow_tutorial.py --json | python -m json.tool > $null
+```
+
+55件のテスト、リンク・CSV・JSON検査、JSONスモークが通過したら、pushする。
+
+```powershell
+git push -u origin feat/v4-major-update
+```
+
+### 5. 表示を確認する
+
+```text
+https://github.com/SunVerdir/ai-orchestration-suiten-system/tree/feat/v4-major-update
+```
+
+- README §4に4枚の図とYouTube 2本が表示される。
+- VISION §3に同じ4枚の図とYouTube 2本が表示される。
+- 図をクリックすると画像が拡大され、動画サムネイルをクリックするとYouTubeが開く。
+- 図・動画の注記に、構想・未検証であることが明記されている。
 
 ---
 

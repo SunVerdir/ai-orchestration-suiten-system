@@ -16,6 +16,7 @@ v4は、AIoSを「構想の説明」から「反証可能な研究プログラ�
 |---|---|
 | ルートREADME | 「研究プログラムの運用入口」として全面刷新。6層アーキテクチャ、4条件比較、H1〜H4、現在地、SWHID注記を追加 |
 | VISION | 「VISION 2030｜萃点を、日本の知の公共財へ」として全面刷新。五つの信念、Level 1〜3、ガバナンスを追加 |
+| キラーコンテンツ | README §4とVISION §3に、4枚の構想図とYouTube 2本を配置。図は実装・導入・効果の証拠ではなく、動画も独立評価ではないと注記 |
 | 新規`v4/` | 運用ハブ、アーキテクチャ、フォルダ設計、論文対応、用語集、主張台帳、評価、WBS、ローカル設置、リリースノート |
 | 論文対応 | 論文v3.0の§1〜§9とrepo資産の対応表、既知の不一致、更新手順を追加 |
 | 評価 | 4条件、H1〜H4、主要・副次、TCO、失敗事例、倫理、中止基準、テンプレートを追加 |
@@ -50,6 +51,7 @@ v4は、AIoSを「構想の説明」から「反証可能な研究プログラ�
 
 - `README.md`
 - `VISION.md`
+- `assets/README.md`（4図の掲載箇所とPNG/WebPの関係を更新）
 - `.zenodo.json`（末尾改行の補正のみ）
 - `PREREGISTRATION.md`（末尾改行の補正のみ）
 - `FILES.sha256`（上記2ファイルのチェックサム更新）
@@ -86,6 +88,7 @@ v4は、AIoSを「構想の説明」から「反証可能な研究プログラ�
 | 単体テスト | `python3 -m unittest discover -s tests -v` | 通過（55件、2026-12-12） |
 | リンク・CSV・JSON検査 | `python3 tools/check_repository.py` | 通過（2026-12-12） |
 | JSONスモーク | `python3 examples/suiten_flow_tutorial.py --json \| python3 -m json.tool` | 通過（2026-12-12） |
+| 図版・動画リンク | 4図の存在、YouTubeサムネイル2本、再生URL | 確認（2026-12-12） |
 | 差分チェック | `git diff --check` | 通過（2026-12-12） |
 | GitHub Actions | `.github/workflows/check.yml` | 未実行（push後） |
 

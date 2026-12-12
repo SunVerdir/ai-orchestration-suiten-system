@@ -14,11 +14,11 @@
 |---|---|---|---|---|
 | M0 | ベースライン固定 | `feat/v4-major-update`のclone | `b71aae3`を確認 | 完了 |
 | M1 | 論文・既存資産の棚卸し | 対応表、主張台帳 | 論文§1〜§9とrepo資産が対応 | 完了 |
-| M2 | ルート文書の刷新 | 新README、新VISION | v3の追記ではなく、v4の目的で再設計 | 完了 |
+| M2 | ルート文書の刷新 | 新README、新VISION、4図、YouTube 2本 | v3の追記ではなく、v4の目的で再設計。キラーコンテンツを両文書に配置 | 完了 |
 | M3 | v4フォルダの設計 | `v4/`一式 | 論文対応、評価、WBS、ローカル設置が揃う | 完了 |
 | M4 | 技術検証 | テスト、リンク、JSONのログ | 55件テスト、リンク検査、JSON検査が通過 | 完了 |
 | M5 | ローカル設置 | 新規clone、差分確認 | `C:\dev\ai-orchestration-suiten-system-v4`で`git status`確認 | 未完了 |
-| M6 | コミット | コミットハッシュ | 変更ファイルが意図どおり | 未完了 |
+| M6 | コミット | コミットハッシュ | 変更ファイルが意図どおり | 完了（本コミット） |
 | M7 | push | `origin/feat/v4-major-update` | GitHub上で差分確認 | 未完了 |
 | M8 | 公開後確認 | 検証ログ | CI、リンク、表示、SWHID注記を確認 | 未完了 |
 | M9 | v4リリース | タグ、DOI、SWHID | 別途、公開判断 | 将来 |
@@ -53,6 +53,7 @@
 | P2-02 | v4 VISIONを執筆 | `VISION.md` | 五つの信念、Level 1〜3、ガバナンス | 完了 |
 | P2-03 | コア宣言を保持 | README/VISION | `tools/check_repository.py`のCORE条件 | 完了 |
 | P2-04 | リンクを設計 | README/VISION | `v4/`、`docs/`、`evidence/`への導線 | 完了 |
+| P2-05 | キラーコンテンツを配置 | README §4、VISION §3 | 4図とYouTube 2本が両文書にあり、構想・未検証の注記付き | 完了 |
 
 ### P3 v4フォルダの設計
 
@@ -78,6 +79,7 @@
 | P4-03 | JSONスモーク | `python3 examples/suiten_flow_tutorial.py --json \| python3 -m json.tool` | JSONとして妥当 | 完了（OK） |
 | P4-04 | 末尾改行検査 | `tools/check_repository.py` | 全対象ファイルに末尾改行 | 完了（既存2ファイルを補正） |
 | P4-05 | 差分レビュー | `git diff --stat`、`git diff --check` | 意図しない変更なし | 完了（OK） |
+| P4-06 | 図版・動画リンク検査 | 画像パス、YouTubeサムネイルURL、リンク先 | 4図が存在し、2動画のサムネイルと再生URLが解決 | 完了 |
 
 ### P5 ローカル設置
 
@@ -107,7 +109,7 @@
 | P7-02 | リモート確認 | `git status`、`git branch -vv` | ahead/behindなし | 未完了 |
 | P7-03 | GitHub差分確認 | ブラウザまたは`gh pr view` | 変更ファイルが一致 | 未完了 |
 | P7-04 | CI確認 | GitHub Actions | テスト・リンク・JSONが通過 | 未完了 |
-| P7-05 | 表示確認 | GitHub上でREADME/VISION | 画像・表・リンクが表示 | 未完了 |
+| P7-05 | 表示確認 | GitHub上でREADME/VISION | 4図、YouTubeサムネイル2本、表、リンクが表示 | 未完了 |
 | P7-06 | SWHID注記確認 | `v4/RELEASE_NOTES.md` | v4未アーカイブと明記 | 未完了 |
 
 ### P8 評価（将来）
@@ -132,6 +134,7 @@ v4の文書刷新は、次を満たしたときに完了とする。
 - [x] 確定・本人報告・設計提案・未検証が区別されている。
 - [x] DOI、ORCID、Wikidata、SWHIDの意味が正確である。
 - [x] 4条件、H1〜H4、棄却条件が論文と整合する。
+- [x] README §4とVISION §3に、4図とYouTube 2本が注記付きで配置されている。
 - [x] テスト、リンク検査、JSON検査が通過する。
 - [ ] ローカルPCの新規フォルダで`git status`がクリーンになる。
 - [ ] コミットが作成され、`feat/v4-major-update`へpushされる。
@@ -150,16 +153,17 @@ v4の文書刷新は、次を満たしたときに完了とする。
 | SWHIDの誤用 | 過大主張 | v3.0.0アーカイブと明記 | 対応済み |
 | v4 DOIの先取り | 引用混乱 | `v4.0.0-draft`と表記 | 対応済み |
 | 既存フォルダの上書き | データ損失 | 新規clone、`robocopy`前にバックアップ | 手順化 |
+| YouTubeサムネイルの外部依存 | 画像が表示されない | 直接URLも併記し、公開ページへのリンクを維持 | 監視 |
 
 ---
 
 ## 5. 次のアクション
 
 1. P4のテスト・リンク検査を実行する。
-2. P5のローカル設置手順を、Windows PowerShellで検証する。
-3. GitHub connectorを有効化できるか確認する。
-4. 可能ならサンドボックスからコミット・pushする。
-5. push後、P7の確認を行い、コミットハッシュと変更ファイルを記録する。
+2. 完全フォルダZIPをWindowsへ展開し、旧フォルダをバックアップして一括差し替える。
+3. ローカルで`git status`、テスト、リンク検査を再実行する。
+4. `feat/v4-major-update`へpushする。
+5. push後、P7の確認（4図・YouTube 2本の表示を含む）を行い、コミットハッシュと変更ファイルを記録する。
 6. v4のSWH保存要求とDOI取得は、公開判断後に別途行う。
 
 ---
