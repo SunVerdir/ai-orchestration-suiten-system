@@ -100,3 +100,6 @@ python examples/suiten_flow_tutorial.py --json
 **違いを問いに、根拠を判断に、判断を社会の試作へ。**
 
 菅野 敦也｜NPO法人 超教育ラボラトリー Inc.｜Society5.0事業部 AI駆動開発チーム
+
+[![archived](https://img.shields.io/badge/archived-swh%3A1%3Adir%3Add7ac8af00e2c95e33c8aacbab39c77074b4a8fb-0077b6)](https://archive.softwareheritage.org/swh:1:dir:dd7ac8af00e2c95e33c8aacbab39c77074b4a8fb)
+
