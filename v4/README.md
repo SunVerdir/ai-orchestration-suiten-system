@@ -2,7 +2,7 @@
 
 # v4 Operating Hub｜比較の質を、研究の単位へ
 
-**状態：v4.0.0-draft／対象ブランチ：`feat/v4-major-update`／論文基準版：v3.0（DOI: 10.5281/zenodo.25113831）**
+**状態：v4.0.0 release candidate／対象ブランチ：`main`／論文基準版：v3.0（DOI: 10.5281/zenodo.25113831）**
 
 このフォルダは、AIoSを「構想の説明」から「反証可能な研究プログラム」へ移すための運用ハブである。ルートの[README](../README.md)と[VISION](../VISION.md)が全体の入口と思想を担い、ここでは論文対応、アーキテクチャ、評価、WBS、ローカル設置を扱う。
 
@@ -86,7 +86,7 @@ v4の文書変更は、次を満たしたときに受入とする。
 - [x] README §4とVISION §3に、4枚のキラー図とYouTube 2本が、構想・未検証の注記付きで配置されている。
 - [x] ローカルPCの新規フォルダ設置、`git status`／`git diff`、コミット、pushの手順がある。
 - [x] サンドボックスで全テスト（55件）とリンク検査が通過する。
-- [ ] `feat/v4-major-update`へコミット・pushされ、GitHub上で差分を確認できる。
+- [x] `main`へマージ済み（PR #5、`0f4e6ba`）。GitHub Actionsも成功している。
 
 未完了項目は[WBS](WBS.md)で管理する。
 
@@ -99,10 +99,10 @@ v4の文書変更は、次を満たしたときに受入とする。
 - 永続監査ログ、アクセス制御、削除制御の実装。
 - 4条件比較の本実施。
 - フィールド導入、自治体連携、源内接続。
-- v4 DOIの取得、v4のSWH保存要求。
+- v4.0.0版DOIの取得、v4.0.0のSWH保存要求。
 
 これらはLevel 2以降、または評価実施後の課題である。**文書の準備を、実装・実証の完了と呼ばない。**
 
 ---
 
-[ルートREADME](../README.md) · [VISION](../VISION.md) · [論文DOI](https://doi.org/10.5281/zenodo.25113831) · [ソフトウェアDOI](https://doi.org/10.5281/zenodo.25113322)
+[ルートREADME](../README.md) · [VISION](../VISION.md) · [論文DOI](https://doi.org/10.5281/zenodo.25113831) · [ソフトウェアConcept DOI](https://doi.org/10.5281/zenodo.25113321)
