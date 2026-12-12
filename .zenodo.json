@@ -1,0 +1,38 @@
+{
+  "upload_type": "software",
+  "title": "AI Orchestration Suiten System (AIoS): Offline Teaching Prototype and Evaluation Protocol",
+  "version": "v3.0.0",
+  "publication_date": "2026-12-12",
+  "creators": [
+    {
+      "name": "Sugano, Atsunari",
+      "affiliation": "NPO Cho-Kyoiku Laboratory / Keiei DX Lab / Policy FDE",
+      "orcid": "0009-0003-1371-5267"
+    }
+  ],
+  "description": "Reference code and metadata snapshot for the AI Orchestration Suiten System (AIoS) at v3.0.0 (pinned analysis commit 27c70c2ca1773c226e69ce4ba4e9fce6a6a2ef19), accompanying the preprint working paper on human-guided low-cost AI workflows under resource constraints in Japan.",
+  "license": "MIT",
+  "keywords": [
+    "AI orchestration",
+    "suiten",
+    "Agreement-Is-Not-Proof",
+    "AINP",
+    "resource constraints",
+    "human oversight",
+    "Japan"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/SunVerdir/ai-orchestration-suiten-system",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.wikidata.org/wiki/Q100455577",
+      "relation": "isDocumentedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ]
+}

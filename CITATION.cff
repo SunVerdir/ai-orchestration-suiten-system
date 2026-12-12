@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or metadata snapshot, please cite it as below."
+title: "AI Orchestration Suiten System (AIoS): Offline Teaching Prototype and Evaluation Protocol"
+type: software
+authors:
+  - family-names: "Sugano"
+    given-names: "Atsunari"
+    affiliation: "NPO Cho-Kyoiku Laboratory / Keiei DX Lab / Policy FDE"
+    orcid: "https://orcid.org/0009-0003-1371-5267"
+version: "v3.0.0"
+date-released: "2026-12-12"
+license: "MIT"
+repository-code: "https://github.com/SunVerdir/ai-orchestration-suiten-system"
+url: "https://www.sunverdir.com/ai-orchestration-suiten-system"
+keywords:
+  - "AI orchestration"
+  - "suiten"
+  - "Agreement-Is-Not-Proof"
+  - "AINP"
+  - "resource constraints"
+  - "human oversight"
+  - "Japan"
+abstract: "Reference code and metadata snapshot for the AI Orchestration Suiten System (AIoS) at v3.0.0 (pinned analysis commit 27c70c2ca1773c226e69ce4ba4e9fce6a6a2ef19), accompanying the preprint working paper on human-guided low-cost AI workflows under resource constraints in Japan."
