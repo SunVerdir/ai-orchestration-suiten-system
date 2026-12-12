@@ -2,11 +2,11 @@
 
 # WBS｜v4刷新の作業分解と受入条件
 
-**基準日：2026-12-12／対象：`main`／状態：v4.0.0 release candidate**
+**基準日：2026-12-12／対象：`main`／状態：v4.0.0 release**
 
 このWBSは、v4の文書刷新、検証、ローカル設置、コミット、push、公開後確認を、依存関係と受入条件つきで管理する。作業を「終わったつもり」にしないため、**成果物・受入条件・証拠**をセットで記録する。
 
-> 以下のM0、P0-01、P5-01、P7-01等にある`feat/v4-major-update`は、v4開発時の履歴である。v4.0.0の正本は`main`（`0f4e6ba`）であり、新規作業は`main`からブランチを切る。
+> 以下のM0、P0-01、P5-01、P7-01等にある`feat/v4-major-update`は、v4開発時の履歴である。v4.0.0の正本は`main`（`4826375`）であり、新規作業は`main`からブランチを切る。
 
 ---
 
@@ -23,7 +23,7 @@
 | M6 | コミット | コミットハッシュ | 変更ファイルが意図どおり | 完了（`273a763`、`f4dfaf5`） |
 | M7 | push | `main` | PR #5をマージし、GitHub上で差分確認 | 完了（`0f4e6ba`） |
 | M8 | 公開後確認 | 検証ログ | CI、リンク、表示、SWHID注記を確認 | 一部完了（CI・表示は確認済み。SWHIDは未実施） |
-| M9 | v4リリース | タグ、DOI、SWHID | `release/v4.0.0`でメタデータを最終化 | 進行中（タグ・DOI・SWHIDは未実施） |
+| M9 | v4リリース | タグ、DOI、SWHID | `release/v4.0.0`でメタデータを最終化 | 進行中（PR #6マージ済み。タグ・Releaseを作成し、DOI・SWHIDを確認する） |
 
 ---
 
@@ -161,12 +161,11 @@ v4の文書刷新は、次を満たしたときに完了とする。
 
 ## 5. 次のアクション
 
-1. `release/v4.0.0`のメタデータPRをレビューし、`main`へマージする。
-2. `v4.0.0`タグとGitHub Releaseを作成する。
-3. Zenodo版DOIを確認し、`docs/VERSION_MAP.md`へ追記する。
-4. Software Heritageへ保存要求し、SWHIDを確認する。
-5. README/VISIONの4図・YouTube 2本の表示を最終確認する。
-6. v4.1以降の評価計画を開始する。
+1. `v4.0.0`タグとGitHub Releaseを作成する。
+2. Zenodo版DOIを確認し、`docs/VERSION_MAP.md`へ追記する。
+3. Software Heritageへ保存要求し、SWHIDを確認する。
+4. README/VISIONの4図・YouTube 2本の表示を最終確認する。
+5. v4.1以降の評価計画を開始する。
 
 ---
 

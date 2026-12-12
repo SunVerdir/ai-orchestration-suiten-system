@@ -2,11 +2,11 @@
 
 # Release Notes｜v4.0.0
 
-**リリース予定日：2026-12-12（JST）／状態：release candidate／ブランチ：`main`／予定タグ：`v4.0.0`**
+**リリース日：2026-12-12（JST）／状態：released／ブランチ：`main`／タグ：`v4.0.0`**
 
 v4は、AIoSを「構想の説明」から「反証可能な研究プログラム」へ移すための大型アップデートである。ルートREADMEとVISIONを全面刷新し、`v4/`に論文対応、アーキテクチャ、評価、WBS、ローカル設置を追加した。既存の`docs/`、`examples/`、`tests/`、`evidence/`は削除せず、v3.0の歴史的資産として接続する。
 
-> **v4.0.0はrelease candidateである。GitHub Release作成時にZenodo版DOIが付与され、SWHIDは公開後に保存要求する。本ファイルの時点では、v4.0.0の版DOI・SWHIDはまだ未付与である。**
+> **v4.0.0は2026-12-12に公開した。GitHub Release作成時にZenodo版DOIが付与され、SWHIDは公開後に保存要求する。本ファイルの時点では、v4.0.0の版DOI・SWHIDはまだ未付与である。**
 
 ---
 
@@ -33,7 +33,7 @@ v4は、AIoSを「構想の説明」から「反証可能な研究プログラ�
 | 論文（査読前） | v3.0 | `10.5281/zenodo.25113831` | 公開済み |
 | ソフトウェア | v3.0.0 | `10.5281/zenodo.25113322` | 公開済み |
 | ソフトウェアConcept DOI | v3系 | `10.5281/zenodo.25113321` | 公開済み |
-| リポジトリv4.0.0 | v4.0.0 | 予定タグ `v4.0.0` | release candidate |
+| リポジトリv4.0.0 | v4.0.0 | タグ `v4.0.0` | 公開済み |
 | v4.0.0 版DOI | v4.0.0 | リリース時に発行 | 未付与 |
 | SWHID v3.0.0 | `swh:1:dir:dd7ac8...` | v3.0.0ツリー（`74cb649`） | 確認済み |
 | SWHID v4.0.0 | 未取得 | なし | 公開後に保存要求 |
@@ -120,7 +120,7 @@ https://github.com/SunVerdir/ai-orchestration-suiten-system/actions/runs/4896430
 
 ## 6. リリース条件
 
-v4.0.0として公開する前に、次を満たす。
+v4.0.0の公開時に、次を確認する。
 
 - [x] ルートREADMEとVISIONの最終レビュー。
 - [x] `v4/`の全文書のリンク検査。
@@ -128,17 +128,18 @@ v4.0.0として公開する前に、次を満たす。
 - [x] `tools/check_repository.py`通過。
 - [x] `git diff --check`通過。
 - [x] ローカルPCの新規フォルダで`git status`クリーン。
-- [x] `main`へマージ（PR #5、`0f4e6ba`）。
+- [x] `main`へマージ（PR #5、`0f4e6ba`、PR #6、`4826375`）。
 - [x] GitHub Actions通過。
 - [x] GitHub上で差分確認。
 - [x] `FILES.sha256`、`CITATION.cff`、`.zenodo.json`、`docs/VERSION_MAP.md`の更新。
 - [x] リリースノートの最終化。
-- [ ] `release/v4.0.0`のPRを`main`へマージ。
-- [ ] `v4.0.0`タグとGitHub Releaseを作成。
+- [x] `release/v4.0.0`のPRを`main`へマージ（PR #6、`4826375`）。
+- [x] `v4.0.0`タグを作成。
+- [ ] GitHub Releaseを作成。
 - [ ] Zenodo版DOIを確認し、`docs/VERSION_MAP.md`へ追記。
 - [ ] Software Heritageへ保存要求し、SWHIDを確認。
 
-**release candidateの段階では、未完了項目を「完了」と書かない。**
+**公開時点では、未完了項目を「完了」と書かない。**
 
 ---
 

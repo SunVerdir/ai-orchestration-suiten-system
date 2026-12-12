@@ -14,7 +14,7 @@
 [![License: MIT](https://img.shields.io/badge/code-MIT-yellow)](LICENSE)
 [![Docs: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-lightgrey)](LICENSE-DOCS)
 
-**基準日：2026-12-12／対象ブランチ：`main`／ソフトウェア版：v4.0.0（リリース準備中）／論文版：v3.0**
+**基準日：2026-12-12／対象ブランチ：`main`／ソフトウェア版：v4.0.0／論文版：v3.0**
 
 ---
 

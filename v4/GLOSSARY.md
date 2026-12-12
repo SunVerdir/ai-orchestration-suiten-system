@@ -53,7 +53,7 @@
 | **Wikidata** | `Q100455577` | 著者識別子 |
 | **SWHID（v3.0.0）** | `swh:1:dir:dd7ac8af00e2c95e33c8aacbab39c77074b4a8fb` | v3.0.0リリース時点のツリー。v4.0.0のSWHIDではない |
 | **SWHID（Zenodo梱包）** | `swh:1:dir:b9fabfdd7fab03d800b4841dac5a03847397b813` | Zenodoが梱包したディレクトリ。repoルートではない |
-| **v4.0.0** | v4.0.0リリース版（`release/v4.0.0`で最終化） | 版DOI・SWHIDはリリース後に付与 |
+| **v4.0.0** | v4.0.0リリース版（`main`、PR #6でマージ） | 版DOI・SWHIDはリリース後に付与 |
 
 ---
 
