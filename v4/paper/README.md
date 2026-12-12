@@ -24,6 +24,7 @@
 | ライセンス | CC BY 4.0（本文） |
 | 論文DOI | [10.5281/zenodo.25113831](https://doi.org/10.5281/zenodo.25113831) |
 | ソフトウェアv3.0.0版DOI | [10.5281/zenodo.25113322](https://doi.org/10.5281/zenodo.25113322) |
+| ソフトウェアv4.0.0版DOI | [10.5281/zenodo.25122316](https://doi.org/10.5281/zenodo.25122316) |
 | ソフトウェアConcept DOI | [10.5281/zenodo.25113321](https://doi.org/10.5281/zenodo.25113321) |
 
 ---
@@ -84,6 +85,8 @@
 **ソフトウェア**
 
 > Sugano, Atsunari (2026). AI Orchestration Suiten System (AIoS): Offline Teaching Prototype and Evaluation Protocol (v3.0.0). Zenodo. https://doi.org/10.5281/zenodo.25113322
+
+> Sugano, Atsunari (2026). AI Orchestration Suiten System (AIoS) (v4.0.0). Zenodo. https://doi.org/10.5281/zenodo.25122316
 
 ---
 

@@ -8,6 +8,7 @@
 
 [![Version](https://img.shields.io/badge/version-v4.0.0-blue)](https://github.com/SunVerdir/ai-orchestration-suiten-system/tree/main)
 [![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25113831.svg)](https://doi.org/10.5281/zenodo.25113831)
+[![Software v4.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25122316.svg)](https://doi.org/10.5281/zenodo.25122316)
 [![Software Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25113321.svg)](https://doi.org/10.5281/zenodo.25113321)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1371--5267-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-1371-5267)
 [![Wikidata](https://img.shields.io/badge/Wikidata-Q100455577-006699)](https://www.wikidata.org/wiki/Q100455577)
@@ -181,7 +182,8 @@ v4の評価は、同じ資料パケット、同じ成果物評価基準、同じ
 
 | 状態 | 内容 | 根拠 |
 |---|---|---|
-| **確定** | 論文DOI `10.5281/zenodo.25113831`、ソフトウェアConcept DOI `10.5281/zenodo.25113321`、v3.0.0版DOI `10.5281/zenodo.25113322`、ORCID、Wikidata | Zenodo、ORCID、Wikidata |
+| **確定** | 論文DOI `10.5281/zenodo.25113831`、ソフトウェアConcept DOI `10.5281/zenodo.25113321`、v3.0.0版DOI `10.5281/zenodo.25113322`、v4.0.0版DOI `10.5281/zenodo.25122316`、ORCID、Wikidata | Zenodo、ORCID、Wikidata |
+| **確定** | v4.0.0タグのSWHIDは `swh:1:dir:03ead594fb8997d73396922e1645192912be775d`（ツリー）、`swh:1:rev:254ceb78de61616bf732ceea1b99a78633003605`（リビジョン） | [Software Heritage](https://archive.softwareheritage.org/swh:1:dir:03ead594fb8997d73396922e1645192912be775d) |
 | **確定** | v3.0 PDFは27ページ、SHA256 `f228b969...c80a98` | [VERSION_MAP](docs/VERSION_MAP.md) |
 | **確定** | 固定コミット`27c70c2`で55件のテストが通過 | [STATUS](STATUS.md)、`evidence/code-checks/` |
 | **確定** | 公開教材は外部AI・API・実データ・永続台帳に接続しない | `examples/`、`tests/` |
@@ -249,7 +251,7 @@ PREREGISTRATION.md
 | `PREREGISTRATION.md` | 評価の事前登録テンプレート | v4評価の基準文書 |
 | `STATUS.md` | 実装・実証の現在地 | 更新対象。v4でも参照 |
 | `PROJECT_FACTS.md` | 主体・体制・確定情報 | 更新対象。v4でも参照 |
-| `CITATION.cff` / `.zenodo.json` | ソフトウェアv4.0.0のメタデータ | v4.0.0リリース用に更新済み。版DOIはリリース時に付与 |
+| `CITATION.cff` / `.zenodo.json` | ソフトウェアv4.0.0のメタデータ | v4.0.0リリース用に更新済み。版DOI `10.5281/zenodo.25122316` を記録 |
 | `assets/` / `demo/` | 図版・動画・デモ素材 | コミュニケーション用。効果の証拠ではない |
 | `feedback/` / `resources/` | 意見・公開資源 | 地域・研究者との接続 |
 
@@ -276,9 +278,9 @@ PREREGISTRATION.md
 
 **ソフトウェア**
 
-> Sugano, Atsunari (2026). AI Orchestration Suiten System (AIoS) (v4.0.0). Zenodo. https://doi.org/10.5281/zenodo.25113321
+> Sugano, Atsunari (2026). AI Orchestration Suiten System (AIoS) (v4.0.0). Zenodo. https://doi.org/10.5281/zenodo.25122316
 
-v3.0.0の版DOIは `10.5281/zenodo.25113322`。v4.0.0の版DOIは、GitHub Release作成時にZenodoが発行する。
+v3.0.0の版DOIは `10.5281/zenodo.25113322`。v4.0.0の版DOIは `10.5281/zenodo.25122316` であり、Concept DOI `10.5281/zenodo.25113321` は版をまたぐ引用に使う。
 
 自作コードは[MIT](LICENSE)、自作文書は[CC BY 4.0](LICENSE-DOCS)である。画像、動画、AIサービス画面、モデル出力などは各出典・権利条件に従い、これらのライセンスを一括適用しない。詳細は[LICENSING](LICENSING.md)と[THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md)を参照。
 
@@ -286,11 +288,12 @@ v3.0.0の版DOIは `10.5281/zenodo.25113322`。v4.0.0の版DOIは、GitHub Relea
 
 ## 13. リリース同一性とSWHIDの注記
 
-v3.0.0のSoftware Heritageディレクトリは `swh:1:dir:dd7ac8af00e2c95e33c8aacbab39c77074b4a8fb` である。これはv3.0.0リリース時点のツリー（コミット`74cb649`）に対応し、v4.0.0の先頭（`main`）を指すものではない。Zenodoソフトウェアレコードに表示される `swh:1:dir:b9fabfdd7fab03d800b4841dac5a03847397b813` は、Zenodoが梱包したディレクトリであり、リポジトリのルートツリーではない。
+v3.0.0のSoftware Heritageディレクトリは `swh:1:dir:dd7ac8af00e2c95e33c8aacbab39c77074b4a8fb` である。これはv3.0.0リリース時点のツリー（コミット`74cb649`）に対応し、v4.0.0タグ（`254ceb7`）を指すものではない。Zenodoソフトウェアレコードに表示される `swh:1:dir:b9fabfdd7fab03d800b4841dac5a03847397b813` は、Zenodoが梱包したディレクトリであり、リポジトリのルートツリーではない。
 
-v4.0.0のSWHIDは、公開後にSoftware Heritageへ保存要求を行い、確定した時点で[リリースノート](v4/RELEASE_NOTES.md)に追記する。**現時点で、v4.0.0がSWHにアーカイブ済みであるとは主張しない。**
+v4.0.0タグのSWHIDは `swh:1:dir:03ead594fb8997d73396922e1645192912be775d` である。これはタグコミット `254ceb7` のツリーに対応し、タグ後の`main`変更は含まない。SWHリビジョンは `swh:1:rev:254ceb78de61616bf732ceea1b99a78633003605`、スナップショットは `swh:1:snp:b3e8a714063b17d891df4c5f6ade5078e6d35ec2` である。
 
 [![v3.0.0 archived](https://img.shields.io/badge/v3.0.0%20archived-swh%3A1%3Adir%3Add7ac8af00e2c95e33c8aacbab39c77074b4a8fb-0077b6)](https://archive.softwareheritage.org/swh:1:dir:dd7ac8af00e2c95e33c8aacbab39c77074b4a8fb)
+[![v4.0.0 archived](https://img.shields.io/badge/v4.0.0%20archived-swh%3A1%3Adir%3A03ead594fb8997d73396922e1645192912be775d-0077b6)](https://archive.softwareheritage.org/swh:1:dir:03ead594fb8997d73396922e1645192912be775d)
 
 ---
 
@@ -302,7 +305,6 @@ v4.0.0のSWHIDは、公開後にSoftware Heritageへ保存要求を行い、確�
 - 子ども食堂、自治体、地域企業の現場で導入済みであること。
 - 給付、資格、食品安全、医療、法務、予算配分を自動判断できること。
 - ガバメントAI「源内」、フィジカルAI、SI（超知能）と接続済みであること。
-- v4.0.0のSWHIDまたは版DOIが発行済みであること。
 
 これらは「できていない」ことを恥じるリストではない。**研究の現在地を正確に示すための境界線**である。
 

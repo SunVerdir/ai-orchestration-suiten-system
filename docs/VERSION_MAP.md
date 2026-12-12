@@ -3,7 +3,8 @@
 - **Reference Date:** 2026-12-12
 - **Repository:** `SunVerdir/ai-orchestration-suiten-system`
 - **Current release line:** `v4.0.0` (released)
-- **Current main commit:** `482637515d104d7b5ef90a4cf3bd040bda60e3e3`
+- **PR #6 merge commit:** `482637515d104d7b5ef90a4cf3bd040bda60e3e3`
+- **v4.0.0 tag commit:** `254ceb78de61616bf732ceea1b99a78633003605`
 - **Release branch:** `release/v4.0.0` (merged via PR #6)
 
 ## v4.0.0 Release Identity
@@ -11,11 +12,14 @@
 | Artifact / Identifier | Value / Target | Notes |
 |---|---|---|
 | Software version | `v4.0.0` | Released; `v4.0.0` tag |
-| Repository main commit | `482637515d104d7b5ef90a4cf3bd040bda60e3e3` | PR #6 merge commit |
+| PR #6 merge commit | `482637515d104d7b5ef90a4cf3bd040bda60e3e3` | Metadata PR merge commit |
+| v4.0.0 tag commit | `254ceb78de61616bf732ceea1b99a78633003605` | `release: mark v4.0.0 release identity` |
 | Release branch | `release/v4.0.0` | Merged via PR #6 |
 | Software Concept DOI | `10.5281/zenodo.25113321` | Version-independent; resolves to the latest release |
-| v4.0.0 version DOI | To be assigned | Issued by Zenodo after the GitHub Release |
-| v4.0.0 SWHID | To be requested | Requested after release |
+| v4.0.0 version DOI | `10.5281/zenodo.25122316` | Zenodo record 25122316 |
+| v4.0.0 SWHID (directory) | `swh:1:dir:03ead594fb8997d73396922e1645192912be775d` | Tree of tag commit `254ceb7` |
+| v4.0.0 SWHID (revision) | `swh:1:rev:254ceb78de61616bf732ceea1b99a78633003605` | Tagged revision |
+| v4.0.0 snapshot | `swh:1:snp:b3e8a714063b17d891df4c5f6ade5078e6d35ec2` | Software Heritage snapshot |
 | Working paper | `v3.0` | DOI `10.5281/zenodo.25113831` |
 | Code license | MIT | Reference code and repository release |
 | Document license | CC BY 4.0 | Original documents; third-party materials follow their own terms |

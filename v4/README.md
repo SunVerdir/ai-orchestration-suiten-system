@@ -86,7 +86,7 @@ v4の文書変更は、次を満たしたときに受入とする。
 - [x] README §4とVISION §3に、4枚のキラー図とYouTube 2本が、構想・未検証の注記付きで配置されている。
 - [x] ローカルPCの新規フォルダ設置、`git status`／`git diff`、コミット、pushの手順がある。
 - [x] サンドボックスで全テスト（55件）とリンク検査が通過する。
-- [x] `main`へマージ済み（PR #5、`0f4e6ba`、PR #6、`4826375`）。GitHub Actionsも成功している。
+- [x] `main`へマージ済み（PR #5、`0f4e6ba`、PR #6、`4826375`）。v4.0.0タグは`254ceb7`。GitHub Actionsも成功している。
 
 未完了項目は[WBS](WBS.md)で管理する。
 
@@ -99,10 +99,10 @@ v4の文書変更は、次を満たしたときに受入とする。
 - 永続監査ログ、アクセス制御、削除制御の実装。
 - 4条件比較の本実施。
 - フィールド導入、自治体連携、源内接続。
-- v4.0.0版DOIの取得、v4.0.0のSWH保存要求。
+- v4.1以降の版DOI取得、SWH保存要求。
 
 これらはLevel 2以降、または評価実施後の課題である。**文書の準備を、実装・実証の完了と呼ばない。**
 
 ---
 
-[ルートREADME](../README.md) · [VISION](../VISION.md) · [論文DOI](https://doi.org/10.5281/zenodo.25113831) · [ソフトウェアConcept DOI](https://doi.org/10.5281/zenodo.25113321)
+[ルートREADME](../README.md) · [VISION](../VISION.md) · [論文DOI](https://doi.org/10.5281/zenodo.25113831) · [ソフトウェアv4.0.0版DOI](https://doi.org/10.5281/zenodo.25122316) · [ソフトウェアConcept DOI](https://doi.org/10.5281/zenodo.25113321)
