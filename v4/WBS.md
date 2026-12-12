@@ -2,9 +2,11 @@
 
 # WBS｜v4刷新の作業分解と受入条件
 
-**基準日：2026-12-12／対象：`feat/v4-major-update`／状態：v4.0.0-draft**
+**基準日：2026-12-12／対象：`main`／状態：v4.0.0 release candidate**
 
 このWBSは、v4の文書刷新、検証、ローカル設置、コミット、push、公開後確認を、依存関係と受入条件つきで管理する。作業を「終わったつもり」にしないため、**成果物・受入条件・証拠**をセットで記録する。
+
+> 以下のM0、P0-01、P5-01、P7-01等にある`feat/v4-major-update`は、v4開発時の履歴である。v4.0.0の正本は`main`（`0f4e6ba`）であり、新規作業は`main`からブランチを切る。
 
 ---
 
@@ -17,11 +19,11 @@
 | M2 | ルート文書の刷新 | 新README、新VISION、4図、YouTube 2本 | v3の追記ではなく、v4の目的で再設計。キラーコンテンツを両文書に配置 | 完了 |
 | M3 | v4フォルダの設計 | `v4/`一式 | 論文対応、評価、WBS、ローカル設置が揃う | 完了 |
 | M4 | 技術検証 | テスト、リンク、JSONのログ | 55件テスト、リンク検査、JSON検査が通過 | 完了 |
-| M5 | ローカル設置 | 新規clone、差分確認 | `C:\dev\ai-orchestration-suiten-system-v4`で`git status`確認 | 未完了 |
-| M6 | コミット | コミットハッシュ | 変更ファイルが意図どおり | 完了（本コミット） |
-| M7 | push | `origin/feat/v4-major-update` | GitHub上で差分確認 | 未完了 |
-| M8 | 公開後確認 | 検証ログ | CI、リンク、表示、SWHID注記を確認 | 未完了 |
-| M9 | v4リリース | タグ、DOI、SWHID | 別途、公開判断 | 将来 |
+| M5 | ローカル設置 | 新規clone、差分確認 | `C:\dev\ai-orchestration-suiten-system-git`を`main`へ更新し、`git status`クリーン | 完了 |
+| M6 | コミット | コミットハッシュ | 変更ファイルが意図どおり | 完了（`273a763`、`f4dfaf5`） |
+| M7 | push | `main` | PR #5をマージし、GitHub上で差分確認 | 完了（`0f4e6ba`） |
+| M8 | 公開後確認 | 検証ログ | CI、リンク、表示、SWHID注記を確認 | 一部完了（CI・表示は確認済み。SWHIDは未実施） |
+| M9 | v4リリース | タグ、DOI、SWHID | `release/v4.0.0`でメタデータを最終化 | 進行中（タグ・DOI・SWHIDは未実施） |
 
 ---
 
@@ -31,7 +33,7 @@
 
 | ID | 作業 | 成果物 | 受入条件 | 状態 |
 |---|---|---|---|---|
-| P0-01 | リポジトリをclone | 作業ツリー | `feat/v4-major-update`、`b71aae3` | 完了 |
+| P0-01 | リポジトリをclone | 作業ツリー | `feat/v4-major-update`、`b71aae3`（履歴） | 完了 |
 | P0-02 | 既存ツリーを棚卸し | ファイル一覧 | `docs/`、`evidence/`、`tests/`等を確認 | 完了 |
 | P0-03 | 既存README/VISIONを精読 | 要約 | v3の主張・留保を把握 | 完了 |
 | P0-04 | SWHIDを照合 | 注記 | `dd7ac8`がv3.0.0ツリー、`b9fabf`がZenodo梱包と確認 | 完了 |
@@ -85,32 +87,32 @@
 
 | ID | 作業 | コマンド | 受入条件 | 状態 |
 |---|---|---|---|---|
-| P5-01 | 新規フォルダ作成 | `git clone --branch feat/v4-major-update ... C:\dev\ai-orchestration-suiten-system-v4` | 既存フォルダと衝突しない | 未完了 |
-| P5-02 | 最新化 | `git fetch origin`、`git switch`、`git pull --ff-only` | 先頭が一致 | 未完了 |
-| P5-03 | ステージング適用（必要時） | `robocopy` | `.git`を上書きしない | 未完了 |
-| P5-04 | 差分確認 | `git status --short`、`git diff --stat` | 意図したファイルのみ | 未完了 |
-| P5-05 | テスト | ローカルPython | 55件通過 | 未完了 |
-| P5-06 | リンク検査 | ローカルPython | エラー0 | 未完了 |
+| P5-01 | 新規フォルダ作成 | `git clone --branch main ... C:\dev\ai-orchestration-suiten-system-v4` | 既存フォルダと衝突しない | 完了（`main`で確認） |
+| P5-02 | 最新化 | `git fetch origin`、`git switch`、`git pull --ff-only` | 先頭が一致 | 完了 |
+| P5-03 | ステージング適用（必要時） | `robocopy` | `.git`を上書きしない | 完了（完全版ZIPで検証） |
+| P5-04 | 差分確認 | `git status --short`、`git diff --stat` | 意図したファイルのみ | 完了 |
+| P5-05 | テスト | ローカルPython | 55件通過 | 完了 |
+| P5-06 | リンク検査 | ローカルPython | エラー0 | 完了 |
 
 ### P6 コミット
 
 | ID | 作業 | コマンド | 受入条件 | 状態 |
 |---|---|---|---|---|
-| P6-01 | 変更を確認 | `git diff -- README.md VISION.md v4` | 内容が最終稿 | 未完了 |
-| P6-02 | ステージ | `git add README.md VISION.md v4` | 意図したファイルのみ | 未完了 |
-| P6-03 | コミット | `git commit -m "feat(v4): align repository with AIoS working paper"` | コミット作成 | 未完了 |
-| P6-04 | ハッシュ確認 | `git log -1 --oneline` | ハッシュを記録 | 未完了 |
+| P6-01 | 変更を確認 | `git diff -- README.md VISION.md v4` | 内容が最終稿 | 完了 |
+| P6-02 | ステージ | `git add README.md VISION.md v4` | 意図したファイルのみ | 完了 |
+| P6-03 | コミット | `git commit -m "feat(v4): align repository with AIoS working paper"` | コミット作成 | 完了（`273a763`、`f4dfaf5`） |
+| P6-04 | ハッシュ確認 | `git log -1 --oneline` | ハッシュを記録 | 完了 |
 
 ### P7 push・公開後確認
 
 | ID | 作業 | コマンド | 受入条件 | 状態 |
 |---|---|---|---|---|
-| P7-01 | push | `git push origin feat/v4-major-update` | リモートが更新 | 未完了 |
-| P7-02 | リモート確認 | `git status`、`git branch -vv` | ahead/behindなし | 未完了 |
-| P7-03 | GitHub差分確認 | ブラウザまたは`gh pr view` | 変更ファイルが一致 | 未完了 |
-| P7-04 | CI確認 | GitHub Actions | テスト・リンク・JSONが通過 | 未完了 |
-| P7-05 | 表示確認 | GitHub上でREADME/VISION | 4図、YouTubeサムネイル2本、表、リンクが表示 | 未完了 |
-| P7-06 | SWHID注記確認 | `v4/RELEASE_NOTES.md` | v4未アーカイブと明記 | 未完了 |
+| P7-01 | push | `git push origin feat/v4-major-update` | リモートが更新 | 完了（PR #5を`main`へマージ） |
+| P7-02 | リモート確認 | `git status`、`git branch -vv` | ahead/behindなし | 完了 |
+| P7-03 | GitHub差分確認 | ブラウザまたは`gh pr view` | 変更ファイルが一致 | 完了 |
+| P7-04 | CI確認 | GitHub Actions | テスト・リンク・JSONが通過 | 完了（run 48964308486） |
+| P7-05 | 表示確認 | GitHub上でREADME/VISION | 4図、YouTubeサムネイル2本、表、リンクが表示 | 完了 |
+| P7-06 | SWHID注記確認 | `v4/RELEASE_NOTES.md` | v4.0.0未アーカイブと明記 | 完了 |
 
 ### P8 評価（将来）
 
@@ -136,9 +138,9 @@ v4の文書刷新は、次を満たしたときに完了とする。
 - [x] 4条件、H1〜H4、棄却条件が論文と整合する。
 - [x] README §4とVISION §3に、4図とYouTube 2本が注記付きで配置されている。
 - [x] テスト、リンク検査、JSON検査が通過する。
-- [ ] ローカルPCの新規フォルダで`git status`がクリーンになる。
-- [ ] コミットが作成され、`feat/v4-major-update`へpushされる。
-- [ ] GitHub上で差分とCIが確認できる。
+- [x] ローカルPCの新規フォルダで`git status`がクリーンになる。
+- [x] コミットが作成され、`main`へマージされる（PR #5）。
+- [x] GitHub上で差分とCIが確認できる。
 
 ---
 
@@ -146,12 +148,12 @@ v4の文書刷新は、次を満たしたときに完了とする。
 
 | リスク | 影響 | 対策 | 状態 |
 |---|---|---|---|
-| GitHub connectorが未設定 | pushできない | connectorを有効化するか、ユーザーがローカルでpush | 未解決 |
+| GitHub connectorが未設定 | pushできない | connectorを有効化するか、ユーザーがローカルでpush | 解決済み（push/PRは成功。About設定変更は別権限） |
 | リンク切れ | CI失敗 | `tools/check_repository.py`で検出 | 監視 |
 | 末尾改行なし | 検査失敗 | 全ファイルに改行を付与 | 監視 |
 | CSV列数不一致 | 検査失敗 | テンプレートの列数を固定 | 監視 |
 | SWHIDの誤用 | 過大主張 | v3.0.0アーカイブと明記 | 対応済み |
-| v4 DOIの先取り | 引用混乱 | `v4.0.0-draft`と表記 | 対応済み |
+| v4.0.0版DOIの先取り | 引用混乱 | Concept DOIを使用し、版DOIはリリース後に付与 | 対応済み |
 | 既存フォルダの上書き | データ損失 | 新規clone、`robocopy`前にバックアップ | 手順化 |
 | YouTubeサムネイルの外部依存 | 画像が表示されない | 直接URLも併記し、公開ページへのリンクを維持 | 監視 |
 
@@ -159,12 +161,12 @@ v4の文書刷新は、次を満たしたときに完了とする。
 
 ## 5. 次のアクション
 
-1. P4のテスト・リンク検査を実行する。
-2. 完全フォルダZIPをWindowsへ展開し、旧フォルダをバックアップして一括差し替える。
-3. ローカルで`git status`、テスト、リンク検査を再実行する。
-4. `feat/v4-major-update`へpushする。
-5. push後、P7の確認（4図・YouTube 2本の表示を含む）を行い、コミットハッシュと変更ファイルを記録する。
-6. v4のSWH保存要求とDOI取得は、公開判断後に別途行う。
+1. `release/v4.0.0`のメタデータPRをレビューし、`main`へマージする。
+2. `v4.0.0`タグとGitHub Releaseを作成する。
+3. Zenodo版DOIを確認し、`docs/VERSION_MAP.md`へ追記する。
+4. Software Heritageへ保存要求し、SWHIDを確認する。
+5. README/VISIONの4図・YouTube 2本の表示を最終確認する。
+6. v4.1以降の評価計画を開始する。
 
 ---
 

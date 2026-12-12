@@ -44,7 +44,7 @@ flowchart TB
 
 | 層 | 目的 | 入力 | 出力 | 現行の実装・文書 | 現行の限界 |
 |---|---|---|---|---|---|
-| L0 リリース同一性 | 版と成果物を特定する | DOI、commit、tag、PDF、checksum | 引用可能なリリース | `CITATION.cff`、`.zenodo.json`、`docs/VERSION_MAP.md` | v4 DOI・SWHIDは未取得 |
+| L0 リリース同一性 | 版と成果物を特定する | DOI、commit、tag、PDF、checksum | 引用可能なリリース | `CITATION.cff`、`.zenodo.json`、`docs/VERSION_MAP.md` | v4.0.0の版DOI・SWHIDは未取得（Concept DOIは既存） |
 | L1 人間ガバナンス | 誰が何を決めるかを定める | 目的、権限、同意、リスク | 停止可能な意思決定 | `SECURITY.md`、`PREREGISTRATION.md` | 実運用の権限設計は未実施 |
 | L2 ワークフロー | 比較と判断の手順を定める | 課題、資料、評価基準 | 比較・採否・試作 | `docs/orchestration-flow.md`、`examples/` | 自由文比較・外部AI実行は未実装 |
 | L3 証拠 | 主張と根拠を結びつける | 一次資料、出典、判断理由 | 追跡可能な主張 | `evidence/claims.csv`、`v4/CLAIMS_AND_EVIDENCE.md` | 証拠の自動検証・監査は未実装 |

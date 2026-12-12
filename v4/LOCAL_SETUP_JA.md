@@ -1,12 +1,12 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
-# Local Setup JA｜Windowsでv4の新しい作業コピーを作る
+# Local Setup JA｜Windowsでv4.0.0の新しい作業コピーを作る
 
 **対象：Windows 10/11、PowerShell 5.1以上、Git for Windows、Python 3.10以上**  
 **新しい作業フォルダ：`C:\dev\ai-orchestration-suiten-system-v4`**  
-**ブランチ：`feat/v4-major-update`**
+**ブランチ：`main`**
 
-この手順は、既存の`C:\dev\ai-orchestration-suiten-system-git`を直接上書きしない。新しいフォルダにcloneするか、**完全版ZIPでフォルダごと一括差し替える**。どちらの場合も、旧フォルダのバックアップ、`git status`、テスト、リンク検査を経てからpushする。
+この手順は、既存の`C:\dev\ai-orchestration-suiten-system-git`を直接上書きしない。新しいフォルダにcloneするか、**完全版ZIPでフォルダごと一括差し替える**。どちらの場合も、旧フォルダのバックアップ、`git status`、テスト、リンク検査を経てから、変更がある場合のみレビュー用ブランチへpushする。
 
 ---
 
@@ -48,12 +48,12 @@ New-Item -ItemType Directory -Path "C:\dev" -Force | Out-Null
 
 ---
 
-## 2. `feat/v4-major-update`をcloneする
+## 2. `main`をcloneする
 
 ```powershell
 $Repo = "https://github.com/SunVerdir/ai-orchestration-suiten-system.git"
 
-git clone --branch feat/v4-major-update --single-branch $Repo $Target
+git clone --branch main --single-branch $Repo $Target
 Set-Location $Target
 
 git log -1 --oneline
@@ -68,17 +68,17 @@ git status --short
 
 ```powershell
 git fetch origin
-git switch feat/v4-major-update
-git pull --ff-only origin feat/v4-major-update
+git switch main
+git pull --ff-only origin main
 ```
 
 `--ff-only`は、予期しないマージコミットを防ぐためである。fast-forwardできない場合は、ローカル変更を確認し、勝手にマージしない。
 
 ---
 
-## 4. サンドボックスからのpushが済んでいる場合
+## 4. v4が`main`へマージ済みの場合
 
-この手順が最も安全で簡単である。サンドボックスで`feat/v4-major-update`へpush済みなら、ローカルはcloneするだけでよい。
+この手順が最も安全で簡単である。v4が`main`へマージ済みなら、ローカルはcloneするだけでよい。
 
 ```powershell
 git log --oneline -8
@@ -143,7 +143,7 @@ git status --short
 git branch --show-current
 ```
 
-`feat/v4-major-update`ブランチで、作業ツリーがクリーンであることを確認する。
+`main`ブランチで、作業ツリーがクリーンであることを確認する。
 
 ### 4. テストとリンク検査を再実行する
 
@@ -153,16 +153,17 @@ python tools/check_repository.py
 python examples/suiten_flow_tutorial.py --json | python -m json.tool > $null
 ```
 
-55件のテスト、リンク・CSV・JSON検査、JSONスモークが通過したら、pushする。
+55件のテスト、リンク・CSV・JSON検査、JSONスモークが通過したら、変更がある場合のみ作業ブランチを作成してpushする。
 
 ```powershell
-git push -u origin feat/v4-major-update
+git switch -c docs/v4-local-check
+git push -u origin docs/v4-local-check
 ```
 
 ### 5. 表示を確認する
 
 ```text
-https://github.com/SunVerdir/ai-orchestration-suiten-system/tree/feat/v4-major-update
+https://github.com/SunVerdir/ai-orchestration-suiten-system/tree/main
 ```
 
 - README §4に4枚の図とYouTube 2本が表示される。
@@ -274,10 +275,11 @@ feat(v4): align repository with AIoS working paper
 
 ---
 
-## 9. pushする
+## 9. 変更がある場合にpushする
 
 ```powershell
-git push -u origin feat/v4-major-update
+git switch -c docs/v4-local-check
+git push -u origin docs/v4-local-check
 ```
 
 push後、次を確認する。
@@ -288,7 +290,7 @@ git branch -vv
 git log --oneline -5
 ```
 
-`ahead`や`behind`が表示されず、`origin/feat/v4-major-update`と同期していることを確認する。
+`ahead`や`behind`が表示されず、`origin`の作業ブランチと同期していることを確認する。
 
 ---
 
@@ -297,7 +299,7 @@ git log --oneline -5
 ブラウザで次を開く。
 
 ```text
-https://github.com/SunVerdir/ai-orchestration-suiten-system/tree/feat/v4-major-update
+https://github.com/SunVerdir/ai-orchestration-suiten-system/tree/main
 ```
 
 確認項目：
@@ -321,7 +323,7 @@ push前に問題が見つかった場合、**ローカル変更を捨ててよ�
 git stash push -u -m "v4 work before rollback"
 
 # または、リモートの状態へ戻す（ローカル変更は失われる）
-git reset --hard origin/feat/v4-major-update
+git reset --hard origin/main
 ```
 
 push後に問題が見つかった場合は、履歴を書き換えず、修正コミットを追加する。**`git push --force`は使わない。**

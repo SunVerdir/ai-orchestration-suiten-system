@@ -91,7 +91,7 @@ C:\dev\
 └── aios-v4-staging\                         # 新規。ZIP展開・差分確認用
 ```
 
-- `ai-orchestration-suiten-system-v4`は、`feat/v4-major-update`をcloneした新しい作業コピーである。
+- `ai-orchestration-suiten-system-v4`は、`main`をcloneした新しい作業コピーである。
 - 既存の`-git`フォルダとは履歴を共有するが、作業ディレクトリは分離する。
 - 既存フォルダに未コミット変更がある場合は、先に`git status`で確認し、必要なら`git stash`または別ブランチへ退避する。
 - `C:\dev`直下の既存フォルダ名と衝突する場合は、`ai-orchestration-suiten-system-v4-20261212`のように日付を付ける。
@@ -108,7 +108,7 @@ C:\dev\
 | 文書化 | README/VISIONを刷新 | 論文との整合、リンク検査 |
 | 検証 | テスト・リンク・JSONを実行 | `tests/`、`tools/check_repository.py` |
 | ローカル設置 | 新規cloneへ反映 | `git status`、`git diff`、コミット |
-| 公開 | `feat/v4-major-update`へpush | GitHubで差分確認、PR作成 |
+| 公開 | `release/v4.0.0`等のブランチへpush | GitHubで差分確認、PR作成 |
 | リリース | タグ・DOI・SWHID | `CITATION.cff`、`.zenodo.json`、`RELEASE_NOTES` |
 | 評価 | 4条件比較 | 事前登録、盲検、失敗記録 |
 | 保守 | 版更新・再評価 | 変更履歴、再現性、削除 |
@@ -122,8 +122,8 @@ C:\dev\
 - [x] 既存の`docs/`、`evidence/`、`examples/`、`tests/`へのリンクが切れていない。
 - [x] `v4/`内の文書に、確定・本人報告・設計提案・未検証の区別がある。
 - [x] `tools/check_repository.py`が通過する。
-- [ ] ローカルPCの新規フォルダで`git status`がクリーンになる。
-- [ ] GitHub上で`feat/v4-major-update`の差分が確認できる。
+- [x] ローカルPCの新規フォルダで`git status`がクリーンになる。
+- [x] GitHub上で`main`の差分が確認できる。
 
 ---
 

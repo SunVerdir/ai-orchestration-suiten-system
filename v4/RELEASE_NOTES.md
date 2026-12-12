@@ -1,12 +1,12 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
-# Release Notes｜v4.0.0-draft
+# Release Notes｜v4.0.0
 
-**リリース候補日：2026-12-12（JST）／状態：draft／ブランチ：`feat/v4-major-update`**
+**リリース予定日：2026-12-12（JST）／状態：release candidate／ブランチ：`main`／予定タグ：`v4.0.0`**
 
 v4は、AIoSを「構想の説明」から「反証可能な研究プログラム」へ移すための大型アップデートである。ルートREADMEとVISIONを全面刷新し、`v4/`に論文対応、アーキテクチャ、評価、WBS、ローカル設置を追加した。既存の`docs/`、`examples/`、`tests/`、`evidence/`は削除せず、v3.0の歴史的資産として接続する。
 
-> **v4.0.0-draftは、DOI・SWHID・タグをまだ持たない。v4の公開完了を主張しない。**
+> **v4.0.0はrelease candidateである。GitHub Release作成時にZenodo版DOIが付与され、SWHIDは公開後に保存要求する。本ファイルの時点では、v4.0.0の版DOI・SWHIDはまだ未付与である。**
 
 ---
 
@@ -33,44 +33,48 @@ v4は、AIoSを「構想の説明」から「反証可能な研究プログラ�
 | 論文（査読前） | v3.0 | `10.5281/zenodo.25113831` | 公開済み |
 | ソフトウェア | v3.0.0 | `10.5281/zenodo.25113322` | 公開済み |
 | ソフトウェアConcept DOI | v3系 | `10.5281/zenodo.25113321` | 公開済み |
-| リポジトリv4 | v4.0.0-draft | なし | 作業中 |
+| リポジトリv4.0.0 | v4.0.0 | 予定タグ `v4.0.0` | release candidate |
+| v4.0.0 版DOI | v4.0.0 | リリース時に発行 | 未付与 |
 | SWHID v3.0.0 | `swh:1:dir:dd7ac8...` | v3.0.0ツリー（`74cb649`） | 確認済み |
-| SWHID v4 | 未取得 | なし | 未実施 |
+| SWHID v4.0.0 | 未取得 | なし | 公開後に保存要求 |
 
 ### 2.1 SWHIDの注記
 
-- `swh:1:dir:dd7ac8af00e2c95e33c8aacbab39c77074b4a8fb` は、v3.0.0リリース時点のツリー（コミット`74cb649`）に対応する。**v4ブランチの先頭ではない。**
+- `swh:1:dir:dd7ac8af00e2c95e33c8aacbab39c77074b4a8fb` は、v3.0.0リリース時点のツリー（コミット`74cb649`）に対応する。**v4.0.0の先頭ではない。**
 - Zenodoソフトウェアレコードに表示される `swh:1:dir:b9fabfdd7fab03d800b4841dac5a03847397b813` は、Zenodoが梱包したディレクトリであり、リポジトリのルートツリーではない。
-- v4のSWHIDは、v4公開後にSoftware Heritageへ保存要求を行い、確定した時点で本ファイルに追記する。
+- v4.0.0のSWHIDは、公開後にSoftware Heritageへ保存要求を行い、確定した時点で本ファイルに追記する。
+- v4.0.0の版DOIは、GitHub Release作成時にZenodoが発行する。Concept DOI `10.5281/zenodo.25113321` は、リリース後はv4.0.0を指す。
 
 ---
 
-## 3. 変更ファイル（予定）
+## 3. 変更ファイル
 
-### 3.1 変更
+### 3.1 v4.0.0で変更
 
 - `README.md`
 - `VISION.md`
 - `assets/README.md`（4図の掲載箇所とPNG/WebPの関係を更新）
-- `.zenodo.json`（末尾改行の補正のみ）
-- `PREREGISTRATION.md`（末尾改行の補正のみ）
-- `FILES.sha256`（上記2ファイルのチェックサム更新）
+- `.zenodo.json`（v4.0.0のタイトル・説明・キーワード・関連識別子）
+- `CITATION.cff`（v4.0.0、Concept DOI、v4.0.0の要旨）
+- `PREREGISTRATION.md`（末尾改行の補正）
+- `FILES.sha256`（`.zenodo.json`、`CITATION.cff`、`PREREGISTRATION.md`、`docs/VERSION_MAP.md`のチェックサム）
+- `docs/VERSION_MAP.md`（v4.0.0のリリース同一性を追加）
+- `v4/ARCHITECTURE.md`（L0の版DOI・SWHIDの状態をv4.0.0表記へ更新）
+- `v4/CLAIMS_AND_EVIDENCE.md`（DOIの留保をv4.0.0表記へ更新）
+- `v4/FOLDER_DESIGN.md`（main cloneとブランチ経由公開へ更新）
+- `v4/GLOSSARY.md`（v4.0.0の識別子定義へ更新）
+- `v4/LOCAL_SETUP_JA.md`（main clone、ローカル確認ブランチの手順へ更新）
+- `v4/PAPER_ALIGNMENT.md`（基準ブランチmain、v4.0.0の先頭へ更新）
+- `v4/README.md`（v4.0.0 release candidateへ更新）
+- `v4/RELEASE_NOTES.md`（本ファイル。v4.0.0のリリース条件へ更新）
+- `v4/WBS.md`（M5/M7/CI/表示確認の完了を反映）
+- `v4/paper/README.md`（v3.0.0版DOIの表記を明確化）
+- `v4/evaluation/templates/decision_record.md`（版v4.0.0）
 
-### 3.2 新規
+### 3.2 v4.0.0で新規追加済み（PR #5）
 
-- `v4/README.md`
-- `v4/ARCHITECTURE.md`
-- `v4/FOLDER_DESIGN.md`
-- `v4/PAPER_ALIGNMENT.md`
-- `v4/GLOSSARY.md`
-- `v4/CLAIMS_AND_EVIDENCE.md`
 - `v4/EVALUATION_PROTOCOL.md`
-- `v4/WBS.md`
-- `v4/LOCAL_SETUP_JA.md`
-- `v4/RELEASE_NOTES.md`
-- `v4/paper/README.md`
 - `v4/evaluation/templates/run_log.csv`
-- `v4/evaluation/templates/decision_record.md`
 - `v4/evaluation/templates/negative_case.md`
 
 ### 3.3 保持（削除しない）
@@ -90,9 +94,12 @@ v4は、AIoSを「構想の説明」から「反証可能な研究プログラ�
 | JSONスモーク | `python3 examples/suiten_flow_tutorial.py --json \| python3 -m json.tool` | 通過（2026-12-12） |
 | 図版・動画リンク | 4図の存在、YouTubeサムネイル2本、再生URL | 確認（2026-12-12） |
 | 差分チェック | `git diff --check` | 通過（2026-12-12） |
-| GitHub Actions | `.github/workflows/check.yml` | 未実行（push後） |
+| メタデータ検証 | `.zenodo.json`のJSON解析、`CITATION.cff`のYAML解析 | 通過（release/v4.0.0） |
+| GitHub Actions | `.github/workflows/check.yml` | 成功（`0f4e6ba`、run 48964308486） |
 
-検証結果は、コミット前に`v4/WBS.md`へ追記する。
+GitHub Actions:
+
+https://github.com/SunVerdir/ai-orchestration-suiten-system/actions/runs/48964308486
 
 ---
 
@@ -100,14 +107,14 @@ v4は、AIoSを「構想の説明」から「反証可能な研究プログラ�
 
 | 項目 | 状態 | 対応 |
 |---|---|---|
-| GitHub connector | 未設定 | 有効化するか、ユーザーがローカルでpush |
-| v4 DOI | 未取得 | 公開判断後にZenodoで予約・公開 |
-| v4 SWHID | 未取得 | 公開後に保存要求 |
+| v4.0.0 版DOI | 未付与 | GitHub Release作成時にZenodoが発行 |
+| v4.0.0 SWHID | 未取得 | 公開後にSoftware Heritageへ保存要求 |
 | 4条件比較 | 未実施 | 事前登録、倫理審査、予備調査から開始 |
 | フィールド導入 | 未実施 | 地域の合意・安全・プライバシー確認後 |
 | 源内・フィジカルAI連携 | 未実装 | Level 2以降の課題 |
 | 9.9倍の実測 | 未実施 | 同一条件の比較研究で検証 |
 | 55件のテスト | コード挙動の確認 | 現場効果の証明に転用しない |
+| Zenodo v4.0.0レコード | 未作成 | Release作成後にメタデータとDOIを確認 |
 
 ---
 
@@ -115,20 +122,23 @@ v4は、AIoSを「構想の説明」から「反証可能な研究プログラ�
 
 v4.0.0として公開する前に、次を満たす。
 
-- [ ] ルートREADMEとVISIONの最終レビュー。
-- [ ] `v4/`の全文書のリンク検査。
-- [ ] 55件のテスト通過。
-- [ ] `tools/check_repository.py`通過。
-- [ ] `git diff --check`通過。
-- [ ] ローカルPCの新規フォルダで`git status`クリーン。
-- [ ] `feat/v4-major-update`へpush。
-- [ ] GitHub Actions通過。
-- [ ] GitHub上で差分確認。
-- [ ] `FILES.sha256`、`CITATION.cff`、`.zenodo.json`、`docs/VERSION_MAP.md`の更新。
-- [ ] v4タグ、Zenodo DOI、SWH保存要求。
-- [ ] リリースノートの最終化。
+- [x] ルートREADMEとVISIONの最終レビュー。
+- [x] `v4/`の全文書のリンク検査。
+- [x] 55件のテスト通過。
+- [x] `tools/check_repository.py`通過。
+- [x] `git diff --check`通過。
+- [x] ローカルPCの新規フォルダで`git status`クリーン。
+- [x] `main`へマージ（PR #5、`0f4e6ba`）。
+- [x] GitHub Actions通過。
+- [x] GitHub上で差分確認。
+- [x] `FILES.sha256`、`CITATION.cff`、`.zenodo.json`、`docs/VERSION_MAP.md`の更新。
+- [x] リリースノートの最終化。
+- [ ] `release/v4.0.0`のPRを`main`へマージ。
+- [ ] `v4.0.0`タグとGitHub Releaseを作成。
+- [ ] Zenodo版DOIを確認し、`docs/VERSION_MAP.md`へ追記。
+- [ ] Software Heritageへ保存要求し、SWHIDを確認。
 
-**v4.0.0-draftの段階では、上記の未完了項目を「完了」と書かない。**
+**release candidateの段階では、未完了項目を「完了」と書かない。**
 
 ---
 
@@ -138,7 +148,7 @@ v4.0.0として公開する前に、次を満たす。
 2. 旧docsは削除しない。v4の6層アーキテクチャと対応づける。
 3. `PREREGISTRATION.md`は、v4評価の正本として維持する。
 4. `STATUS.md`と`PROJECT_FACTS.md`は、v4の現在地・主体情報として更新する。
-5. `CITATION.cff`と`.zenodo.json`は、v3.0.0のリリース情報として保持し、v4リリース時に更新する。
+5. `CITATION.cff`と`.zenodo.json`は、v4.0.0のリリース情報として更新した。版DOIはRelease作成後に追記する。
 6. 9.9倍は、効果主張から切り離し、`evidence/productivity-scenario.md`を正本とする。
 7. 新規の主張は、`v4/CLAIMS_AND_EVIDENCE.md`と`evidence/claims.csv`に状態・根拠・留保を付けて追加する。
 
