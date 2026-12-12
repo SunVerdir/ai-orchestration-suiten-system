@@ -1,0 +1,1 @@
+run_id,task_id,condition,participant_id,date,model_service,model_version,prompt_version,start_time,end_time,active_minutes,wait_minutes,verification_minutes,rework_minutes,quality_score,critical_errors,incorrect_adoption,source_coverage,workload_score,tco_jpy,negative_case_id,notes

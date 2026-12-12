@@ -6,14 +6,16 @@
 
 | ファイル | 用途・掲載箇所 |
 |---|---|
-| `ai-orchestration-suiten-configuration-1.webp` | README 図1。人側の総監督とAI側9者の編成・構成図。料金・無料枠は作図時点の事例。 |
-| `ai-orchestration-suiten-configuration-2.webp` | VISION 図2。AIoSの起源、編成・構成、萃点、成果と次の問いの循環を描く概念図。 |
-| `ai-orchestration-suiten-diagram-1.png` | READMEの地域・政策構想図。 |
-| `ai-orchestration-suiten-diagram-2.png` | VISIONの大人食堂・地域構想イメージ。 |
-| `AI-Orchestration_SUI-TEN_Diagram_1.webp` | 既存の宇宙コロニーとしての大人食堂構想図。 |
-| `AI-Orchestration_SUI-TEN_Diagram_2.webp` | 既存の萃点システム・成果物の軌跡を描く概念図。 |
+| `ai-orchestration-suiten-configuration-1.webp` | README図1／VISION図1。人側の総監督とAI側9者（有料オーケストレーター1者＋無料AI 8者）の編成・構成図。料金・無料枠は作図時点の一例。 |
+| `ai-orchestration-suiten-configuration-2.webp` | README図2／VISION図2。AIoSの起源、編成・構成、萃点、成果と次の問いの循環を描く概念図。 |
+| `AI-Orchestration_SUI-TEN_Diagram_1.webp` | README図3／VISION図3。宇宙コロニーとしての大人食堂を描く政策プロトタイプ図。 |
+| `AI-Orchestration_SUI-TEN_Diagram_2.webp` | README図4／VISION図4。AIエージェントと人が共に暮らす未来共同体の想像図。 |
+| `ai-orchestration-suiten-diagram-1.png` | 上記図3のPNG版。WebPと同一画素（2048×1813）。高解像度の原本として保持。 |
+| `ai-orchestration-suiten-diagram-2.png` | 上記図4のPNG版。WebPと同一画素（2048×1365）。高解像度の原本として保持。 |
+| `ai-orchestration-suiten-configuration-1.png` | 図1のPNG版。WebPより大きい原本候補。README/VISIONでは軽量なWebPを使用。 |
+| `ai-orchestration-suiten-configuration-2.png` | 図2のPNG版。WebPより大きい原本候補。README/VISIONでは軽量なWebPを使用。 |
 
-2枚のPNG構想図は既存配布物から引き継ぎ、4枚のWebPは今回の素材整理で原ファイルのまま追加しました。重複して見える図も、異なる説明対象を持つ既存アセットとして保全しています。
+README §4とVISION §3では、同じ4枚のWebPを使用する。PNG版は高解像度の原本・代替版として保持し、文書表示の軽量化のためWebPを優先する。図はすべて構想図・概念図であり、実装済み機能、導入実績、効果の証拠ではない。
 
 ## YouTube動画
 
